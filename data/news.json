@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:19:49.349098+00:00",
+  "updatedAt": "2026-12-24T01:56:10.745612+00:00",
   "categories": [
     "World News",
     "Bangladesh",
@@ -25,31 +25,40 @@
   "total": 1800,
   "articles": [
     {
+      "id": "12c4db63464003b77f0f",
+      "title": "ACTUALIDAD - DW.com",
+      "summary": "ACTUALIDAD DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52SUUwMUhCWG1PNkphVXdiYjhKOGRVZjlFVF9TMGFuWGNob2tCc0FBQi1WM1ZCbl9WYjYwY0wxaHdkaDRlaXNxdGs3MW9lSDZQUUE?oc=5",
+      "publisher": "DW.com",
+      "category": "World News",
+      "published": "2026-12-24T01:36:45+00:00"
+    },
+    {
+      "id": "326ca53b3d66d0b7d688",
+      "title": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title - Sky Sports",
+      "summary": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWFlRZ3dXQjZRRm42RWtNcGVqZ185eFdydkRxYWU5dHpZT18wbkN2c3ZkVGRpbHRUZVZQUWtGTmZYd0ZEQzBZZy1ZQjNmSm9qNFhVUjdZMVpjSGhxdjVTbTd0ZlljZmlpMlphWEpUaGtUNkJWMmhDcTFDV3ZmUGNGLXdHdzQ0RnpCeFMwc1ZWLTdOc2JMaHhtNWlfN1VOaFN6Z3BqeHVaYWVtNXhPSEtsOTFHMXl6Q0pHVzJ6TDZPcFBvTVNPNHVtV0w0YVVfUGxNT0ZFZ0hvTTFWcV9LcnhuUmZLTVRaRS12QmU3dXIxZXN2VFZPUFc3b1BwSC1rNmZ0?oc=5",
+      "publisher": "Sky Sports",
+      "category": "Sports",
+      "published": "2026-12-24T01:22:58+00:00"
+    },
+    {
       "id": "360947a7aabc93bb1d6b",
       "title": "Breaking News, World News and Video from Al Jazeera - Al Jazeera",
       "summary": "Breaking News, World News and Video from Al Jazeera Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBPd3h6VGM0TDlnQTJRaHcwMHkxaG5HcFFUY08yOEpFQ3FjZHB3b3h1bGlwSnRkT3k5SXZORXhjYw?oc=5",
       "publisher": "Al Jazeera",
       "category": "World News",
-      "published": "2026-12-23T20:49:14+00:00"
+      "published": "2026-12-24T00:50:24+00:00"
     },
     {
-      "id": "087d831c7557db2fbca8",
-      "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-      "summary": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "publisher": "Bloomberg.com",
-      "category": "Markets & Finance",
-      "published": "2026-12-23T20:20:51+00:00"
-    },
-    {
-      "id": "3c1831477c875503e3fb",
-      "title": "Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story - The Guardian",
-      "summary": "Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNDFMT1c5YjRIOGc0TXJ4ZnNPUThuQjdqSkttTENJb1gtWFhuWlBmZzRhblNlOUdkQ0QtOFRuTWk4V0tBaWVQUGs3bTRzTjd5N0lsYUxNNjNtYTVsQmcyaUFTb2QtY3Fld2NPNWFLSVU2N0c0Z3k1d0ZaUk55bTRBLXd4U1ZpbzY0LXBRaEp5eDJzMDkxRU9UZFZCZEtBZUY5ZXNWbUQ3bW0yZ3dCc0lBMmZSdTFxRVpvbUlzOWJnUXVrRUlocTNrS25yeGpQNlRSZ3lmcHpGUGZER2tSeFE?oc=5",
+      "id": "8d49a0d2b7cbc9e5e4fc",
+      "title": "Middle East and north Africa - The Guardian",
+      "summary": "Middle East and north Africa The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mUXo4RzBTYnBSblRjT0IyTFFSSWE0b2ZyQlR6RHVPMGdMd1dHTDhYTGxsXzQ4MERJUTNsV2c1YzVxQnA1VFBEc0VlYmgtcDBzSFUtZ1JZWQ?oc=5",
       "publisher": "The Guardian",
-      "category": "Politics",
-      "published": "2026-12-23T20:16:00+00:00"
+      "category": "World News",
+      "published": "2026-12-24T00:33:17+00:00"
     },
     {
       "id": "d4af335eaef7f0353b4e",
@@ -58,7 +67,214 @@
       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
       "publisher": "AP News",
       "category": "Sports",
-      "published": "2026-12-23T20:04:09+00:00"
+      "published": "2026-12-24T00:27:44+00:00"
+    },
+    {
+      "id": "8530dae7f1666144c50d",
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead - Al Jazeera",
+      "summary": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUlibE9lZUV1MlNLNnZsbHhBamFNSEtqWWdIMUFMZlRyeWNvNGZUUmwzb2NmYkNvcElFRG5sbU1QSHdmMkVUbVNMYmY1RF9QUktNXzN0d2tsSGRFLWEwbDJDX0E5V1REMENObkdwSTZtRW16T1U1blRkTTVGYmIyZ0NjbWs5TTlfNUFvd3NvWUh6UXhfVUlleGNEbV9QMnpZMGZHclRJMUgtazBScWRYbWF4b1DSAboBQVVfeXFMUEIwazZBQzVMdFRTamlURTZZRzNFVXYtY3JsRVlXREpGQU1ZelIyVEZ2SDJnQ1B0Q1BaZzlSOTZhMHZIS09TekplaHZEVHBORkxydFdkVVg2VnZMVWwwLTZJOUt3MTRkeEhKTU9ZN1U2b3VVSDA5M2dNdWlVeWQzVGdKYUlMbkhQa2ZpUnRxRG0zd01hbFB0Y3ZhWkdSR2VLTEM4UjJabHBRQ3pENWNsVzd2bV9IWWtXRlFn?oc=5",
+      "publisher": "Al Jazeera",
+      "category": "Politics",
+      "published": "2026-12-24T00:01:36+00:00"
+    },
+    {
+      "id": "9b0b015c5a41d2a4717a",
+      "title": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t - The Hollywood Reporter",
+      "summary": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTMtMmc5SGQwalNXRHlNVTNzb0V5UGUwckdhRWlKWlRhQnJ0SGVUclIxZlFPWHpHTFk5eWNEX2ZFeHI1NHJid3QxTjJmUHdBVldPOWU0RnM0cTFWS1lQZmI1ZEtUWE1ieFZNbVlFNFJtV0p1blVabC1GMEplNVI4UnJtYkpWZWxQMUk0STYyMEFwbkZjUGRobjBzZU9pZHpUMk1HbnhWVTYyYVlDOW00RHlOV0dSQlhGc0Y2Rkpn?oc=5",
+      "publisher": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "published": "2026-12-24T00:00:29+00:00"
+    },
+    {
+      "id": "895c76aee2e75f7c7f9e",
+      "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
+      "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+      "publisher": "Reuters",
+      "category": "Economy",
+      "published": "2026-12-23T23:39:48+00:00"
+    },
+    {
+      "id": "3c1831477c875503e3fb",
+      "title": "Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story - The Guardian",
+      "summary": "Jess Wilson’s government has ‘unfettered power’ in Victoria’s lower house. But in the upper house, it’s a different story The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNDFMT1c5YjRIOGc0TXJ4ZnNPUThuQjdqSkttTENJb1gtWFhuWlBmZzRhblNlOUdkQ0QtOFRuTWk4V0tBaWVQUGs3bTRzTjd5N0lsYUxNNjNtYTVsQmcyaUFTb2QtY3Fld2NPNWFLSVU2N0c0Z3k1d0ZaUk55bTRBLXd4U1ZpbzY0LXBRaEp5eDJzMDkxRU9UZFZCZEtBZUY5ZXNWbUQ3bW0yZ3dCc0lBMmZSdTFxRVpvbUlzOWJnUXVrRUlocTNrS25yeGpQNlRSZ3lmcHpGUGZER2tSeFE?oc=5",
+      "publisher": "The Guardian",
+      "category": "Politics",
+      "published": "2026-12-23T23:12:00+00:00"
+    },
+    {
+      "id": "4bdbbe8041335074eebf",
+      "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif - The Guardian",
+      "summary": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdnRDNGtsSWJJbXNTeTlYYzItVzNHTE1EWFYxQWZKTDg1b0tUNmpMYWNpZ3NJUlpGbVZ6NHdfS0RNS3I4UHhhRnhRVVVySzlRcXV0XzFwOC1RTHVZYlJYQ2pIRlBRN3VmZHNsbTRRNlliNmVKeHFmLUhTeEZzODRfbUNNcjhHVTI3M21OUHViZzNFalBZdEJyOEhxQVNMMnJXVms1NEh4Z0hMQ2RuTFhTcFl3ZExlM0ZHYjgzVzA2S3ZmXzJ1azk3bmNnTlpXT3hsQllOZDQ5R0VjQ3hNR3NpcUlsNlh4Wk5oUlY3VUt4bzgzNUNzT3BlQnR2SDJGQmtDYUNMbTFCNWZxSUdZYzJiVjI4TQ?oc=5",
+      "publisher": "The Guardian",
+      "category": "Entertainment",
+      "published": "2026-12-23T23:11:00+00:00"
+    },
+    {
+      "id": "aac855c0c1af5c78fa88",
+      "title": "SPX | S&P 500 Index Overview - MarketWatch",
+      "summary": "SPX | S&P 500 Index Overview MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeEVlNWFDRE5uemlJYVlkT2o2STFwREgxMFJqeG1tSnNHc1RvbkpXRXVxdXNSRGdueHY3aTM1bmROaEJEZzBBWVFFRHN5UWloV1g0aVc2eHVQZUk?oc=5",
+      "publisher": "MarketWatch",
+      "category": "Markets & Finance",
+      "published": "2026-12-23T22:57:18+00:00"
+    },
+    {
+      "id": "d9064d2993dd5bb91901",
+      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 - AP News",
+      "summary": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
+      "publisher": "AP News",
+      "category": "Entertainment",
+      "published": "2026-12-23T22:39:00+00:00"
+    },
+    {
+      "id": "59094d1afcc3a95d371c",
+      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports - PC Gamer",
+      "summary": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports PC Gamer",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQTlKTjZDVmZGd1k3OGpYQmhHb1JJcmFiMFRJZ24wZTNZam1sUGVXX0F4TjBnNnh6UE42VlpSOWViV1A2a1RYbUpkZXFPc2djVGdjWC01T3d2UnBuYVhablBZWF9nb29ValhkVldXZ2F5ZWNqNnV6VGl2WDJaT2NJVWlYVG1FTVZFSWNPWk4tNzVfeUh6VVY1SU1jb2JGaTI3T2x5dXpMTlc5WldqdDYwODU0NEpCaGdqeWRvUDlxRTdpLWZtSGRFX3o3eUVYRmtWWGRCcUJPYlZRNzlIczMzSkpra1FoSExVTGdkTnA3Q2lRTmxJOWVYZVNR?oc=5",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "published": "2026-12-23T21:59:27+00:00"
+    },
+    {
+      "id": "83a2837bdf46c9ec451a",
+      "title": "Corruption is top complaint among majority of voters frustrated with US politics: Poll - The Hill",
+      "summary": "Corruption is top complaint among majority of voters frustrated with US politics: Poll The Hill",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjhaZjNJNS1lVWhMbGd4RmtJekstUmtpbEx5RGN2b0loSEpvRXdZYjNtX01NZnJvZ3l0TWFUWU5YcG9FT2VTWEdOZUtISDhydVNlUVdqWWhUWmFpQ0hKUXhCcEtldmUtSUF6RE1ITS1MNmZuQWhyMnk1S2pzcHNUUTFGazZJYWptZHZVMmdfZlVpUWlOWDlxaXBB0gGfAUFVX3lxTE85OUM1RVRfS0JwSG5qUmhrUGJMSGVYNURneXBHcEc0eFpFcmV5Mzh0b1ZZQ2hrVHRKLV9KV1ZLbWhweU1fYmwwVmZueW9sdmZDclhKeDQzRVBxMUF0Z2JUMWg0Z0hFZTJ2OFlCWnV3SDkxcnJYLTJDc19mX0VEc2RFOGVLZW83OG5vWDZUeV8wM0lNa2x2UVFyenpUYjFpdw?oc=5",
+      "publisher": "The Hill",
+      "category": "Politics",
+      "published": "2026-12-23T21:53:00+00:00"
+    },
+    {
+      "id": "98dfa8ccedf0f927adde",
+      "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’ - Variety",
+      "summary": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’ Variety",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGlrSGxKVi03WEFqTktKUFpRcklIMWFWZWMzRlFhNmo5dnN3aFZFcnFSVUZ2Vi1MSE02UE9NS0gtbnRkU3RGQTYzWXZsYXRqVWVnRFZiaERHa3ZkM1I2bGZNWFJSRUlaelhKVHpJTmY1dEJ5a09oZFRMbWlwbDZQN3Rva1NfQTdFSHFXSUxvdmRfMGd5M0Y1MGxyMzk2bzhwblhLc1RjSQ?oc=5",
+      "publisher": "Variety",
+      "category": "Movies & TV",
+      "published": "2026-12-23T21:49:00+00:00"
+    },
+    {
+      "id": "087d831c7557db2fbca8",
+      "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
+      "summary": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+      "publisher": "Bloomberg.com",
+      "category": "Markets & Finance",
+      "published": "2026-12-23T21:40:57+00:00"
+    },
+    {
+      "id": "31534a6902d33b95fe3d",
+      "title": "International graduates in US face uncertain futures amid work permit delays - BBC",
+      "summary": "International graduates in US face uncertain futures amid work permit delays BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MGZvQ0VNZDdmdF8wd2lEeWg1MEQxbzdRWjF0ZVl0enNJLU1pTHYxZlBzMVRKR2xjTVRzMFg2ZDNrRmt3d0hqcjBzTGE1ZDRsWld5Z3F2U0ktaUU?oc=5",
+      "publisher": "BBC",
+      "category": "Education",
+      "published": "2026-12-23T21:06:20+00:00"
+    },
+    {
+      "id": "ef3ef477ca041929d58c",
+      "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general - France 24",
+      "summary": "UN gives final approval to Catherine Pollard as caretaker secretary-general France 24",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmV4RUI0bWt0amNVdmpHRFNqQV8xWnkxNGhOVUJIMWRsU181c2N5bHFZMlVEazI1WTBqbU9VaWJEbW9kNUZvVkdWTDNDbTJfU1NNYnVEY1VZWXg4Q3RqME9wSXRfejhUeU5fRnpzNHpxT3ZlNUdmSW5qSUlrcU5TUVhIdkFhZW5CMTJJZEhob0J6MDZ2UXBueG16ekZOMlhVZGQwcEo0bXdJRXlEWVcwaE1kRmItSWdUbkpuVUp3?oc=5",
+      "publisher": "France 24",
+      "category": "World News",
+      "published": "2026-12-23T21:05:23+00:00"
+    },
+    {
+      "id": "61449a043e2d85cdf7be",
+      "title": "Josh Brolin Recalls Childhood Memories With Clint Eastwood Following Dad James Brolin’s Tribute - The Hollywood Reporter",
+      "summary": "Josh Brolin Recalls Childhood Memories With Clint Eastwood Following Dad James Brolin’s Tribute The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVW9peGh1cndIQmJDVFY2VmkwS3lfWUxxN1I5Mjk0TmdmQXJ1OERIeGU5RHNreUc2U3o2d0tLYV9obFVtcExGdFpyYU4tV0x2RHFGTFU4WlNGSEd2eFhuSjV4d0Q1UFhIbjdDUWhyWVZJVUdSZldZcXUxMTAyM2JyeGNMekE4RGhCRGNiRWdvUjJKMXhKd1RadjNHODh3VmVfZzhkS0FfTVl4cVQyNWxrRWlPVnZod0paSDAyZTFaN21CTWZJWWdV?oc=5",
+      "publisher": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "published": "2026-12-23T21:02:13+00:00"
+    },
+    {
+      "id": "fc705eeec74b147c597c",
+      "title": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films' - TVLine",
+      "summary": "Harry Potter TV Show Director Responds To Fans' Movie Comparisons: 'We're Not Trying To Replace The Films' TVLine",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjE2ZF9HLThlT09aM1A5WThzRnY1ZndpS0NMTnVyclhOWnJfRVRpZ2RDTjZvOTc1VXF4cFh3QnJkMUxFOHVWN3hiVWM5bEY4anN5XzYxd0JUVTVYZGxJUm82VUVRaXpTR0dOQVFfNWdPcC1tb1loU0taNGZaWWRIMnNmYWFJWS1DckZhVTlmc2M4VzZkbERJ?oc=5",
+      "publisher": "TVLine",
+      "category": "Movies & TV",
+      "published": "2026-12-23T21:00:00+00:00"
+    },
+    {
+      "id": "a23f544bfd5c2b446685",
+      "title": "'Remigration coordination office ': How far can the AfD push its refugee agenda in Saxony-Anhalt? - DW.com",
+      "summary": "'Remigration coordination office ': How far can the AfD push its refugee agenda in Saxony-Anhalt? DW.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMEUzX0FXaUxSMXJCS1E2cElreXJKOFQ3UFlxRU1mT1MxYThPYzMyS2M5MFJfNnVPbFJKRE1GekdZQndQZjl1V1RJUVkyVkw2RGlJWnZZc2MyVmI1UnV1ZldXenpMYndFb0c0aTQ4REJzbjZ5dklGNDA0cGxiaDJuOWVTeXJ5ZUZkd1dKRWNfaF95SklUM0HSAZYBQVVfeXFMT3RxWjJLTXBhVFNQYWhGd0hpWnp5U0R3MGlDelV5X0tUR2lhdEJhNmRCNktjMkRacXBLR2tWbWpUaVVROG53enJLOFN6WGVBRGxRT3hSQ2czMUI2U2k0Xy1sMW1VUDJkUEFrVDBRRzl0SjVpZ3lhcmtGdDNtNlRCN0E1TENweEQtRE0zNl9Qbmdqa1lzSEZB?oc=5",
+      "publisher": "DW.com",
+      "category": "Politics",
+      "published": "2026-12-23T20:52:46+00:00"
+    },
+    {
+      "id": "b3daf5e901ecb5db9332",
+      "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - Reuters",
+      "summary": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
+      "publisher": "Reuters",
+      "category": "Economy",
+      "published": "2026-12-23T20:49:50+00:00"
+    },
+    {
+      "id": "9afe297d016b01c6cf28",
+      "title": "Tom Brady's NFL Power Rankings: Which Team Has Black Magic, According To The GOAT? - FOX Sports",
+      "summary": "Tom Brady's NFL Power Rankings: Which Team Has Black Magic, According To The GOAT? FOX Sports",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVVFfRVFTUjhhVDgwUmFLRUROZTlJY3cwRWN0a1ZNLUdsTS1Ga3N4SUh2eWVHeGR6VEtCVlVlcVE0cjdCaGc5UDVTVXoyOXFDSjNmRHBOV05qYmVoenF1RUNQSVlTcFI2aFBwU3dCY1NGZnZPdXVjbDRyMEthdnc3c3g4X3pFQUlLM2dxYW9nZDBtSU9JcTdJMlJTNGFhVTVuWC1neUlfdl9UbU5s?oc=5",
+      "publisher": "FOX Sports",
+      "category": "Sports",
+      "published": "2026-12-23T20:47:58+00:00"
+    },
+    {
+      "id": "f9c74a75133879c780cc",
+      "title": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed - Polygon.com",
+      "summary": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIZ0xWSmhMN0dsZzhPWEQxcGdEZGcyMkJVWFZ3N3ZSZGtQTXRFWEhLVXpRZ2RwSmdjclBXV0szRzhhZW9sWXNqVmV4MzV6MDRLVHZzeE1seXhqSG9yNnc?oc=5",
+      "publisher": "Polygon.com",
+      "category": "Gaming",
+      "published": "2026-12-23T20:30:17+00:00"
+    },
+    {
+      "id": "ecad06aa05cd01027d2e",
+      "title": "Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1 - The Hollywood Reporter",
+      "summary": "Streaming Ratings: ‘Murder of JonBenet Ramsey’ Premieres at No. 1 The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQmpWajdsa0J3dkgxTDFQMWxYWE5jOVl0VDZfbEpvTkkwYkRzcS1raUIzeEkwUEw5bjRSRnVNSzJqTGlJaWJDRHpuWkEzZ3BDZ0pHMFBNXzlyN1k1UXpsNU9UcWlaMEg2TllQZl9INU9iUGstWHRDUzZONGx4STkzY2JEN1ZTa1VsTmJjMHZ3dDF4UQ?oc=5",
+      "publisher": "The Hollywood Reporter",
+      "category": "Movies & TV",
+      "published": "2026-12-23T20:23:54+00:00"
+    },
+    {
+      "id": "2e4e7cb93ea39b5eaae4",
+      "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle - Deadline",
+      "summary": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle Deadline",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUduWW9aenVXTE5mQ1VfRFliSUlEWXhLZHNEM2prOE54Nm5pYnZpVzNxb2xHc0VyQXBtcW5YTjA1OVRydVhXUUp5anRXTU92ZUdXY2lNWFZyTGlLN1o1dl8zVFRibEhxaEZBbFNYd0F2dHVjWlQtWVRfS29vNmNOYXZaQjZBRUJPaS1oeFk5VGx3RFhfQ20xQTRpaw?oc=5",
+      "publisher": "Deadline",
+      "category": "Movies & TV",
+      "published": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "id": "33f4691f661cf968053e",
+      "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits - Bloomberg.com",
+      "summary": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVFyN2xXdlR3NEk1RU5obUhGTmhpdlFiQ184SXc0cjJyN1ViYUNFbFRnNHhjdnVyUjBLXzN4WU40b251ZnlsanFtaUVNWHpvdzExUzh5aDFkRVJ5YVpDeTVEejE0d3dOWk4wUjE4SVBRal9fNngxYzFvRm81VjROWVItUkJXRk5mclRVdHFtY2JuVkNIQVJrM2VRVXJKZEk3X3REcXMzVFJ0NE9qaElCWlE0ZnY?oc=5",
+      "publisher": "Bloomberg.com",
+      "category": "Business",
+      "published": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "id": "b7dacd8c04efacfd7de5",
+      "title": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
+      "summary": "Dollar gains as inflation, growth data back Fed hike bets Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "publisher": "Reuters",
+      "category": "Economy",
+      "published": "2026-12-23T19:43:36+00:00"
     },
     {
       "id": "e53e761dd438cb540741",
@@ -67,7 +283,7 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXBrcDJBSzhMd1pxSnd2RXItbTlERWNHcWVNTlltc0Z1SU92QllkbGJwTGpta3BOTnoxWmcxNWw2SUVRRnZ4SzFJcVl0d1Z1NGxuc1pWUTQyYm9Nc014Ui1DNTRyS181VWtvWE54RmpNMVNpU0p5S1g1NWV0aDBVSEJsQ2NhaEZZUWRhaUpjODVjbHJIaTR1dEZlRDRSY2hhYnNfakxxQk5ZTlpoOXBHS1FraDJFczA?oc=5",
       "publisher": "Reuters",
       "category": "Politics",
-      "published": "2026-12-23T19:20:51+00:00"
+      "published": "2026-12-23T19:37:31+00:00"
     },
     {
       "id": "eb4f60cf8584b0e542c3",
@@ -88,6 +304,24 @@
       "published": "2026-12-23T19:15:43+00:00"
     },
     {
+      "id": "7415f008a7d6c2be165a",
+      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026 - Al Jazeera",
+      "summary": "World’s richest man Elon Musk increases his wealth by $203bn in 2026 Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHVUc21TQ1d4OGk4RDdWNE8wMWFON0tCeFI4cE4zSG5EUHNBNjVxZ09qRjVqVml1LW13Qkt3UFJUWExDaFY1U2UtZHNGNnBmWWxlMHJ6X0hOY000VjJRYUEtVmlOTWtNTVNKNnUxU3V0R1ZRRWV6QVJDZHRrSFdSNVVJUExhMTR3MVI4SnNtNUVCMTcyMHVFR1R2dDVkVWVhTjVRaURtbEJ5NUpt0gGyAUFVX3lxTE5ObnZmSFE3RHEzNmd5XzRNaE9tT3lscVFRNkk1YXJQbTlwT3M5azFteVBRQzF1dVQwMHY3Rl9tZEFxS1o0a3VfMDZlTGFKZlRWTk9WeDVRakNSTTRSek9xeDI3NUk0R29YaGZSTVZ0Q21ZQ3lIVGNySklvZ0l0UXFENGZzN1dRc1lndUZ4cHhPS2pORVA3VG1rMW5xYkMwTnZ1TzdfeHI5LVotSnNocFNfa2c?oc=5",
+      "publisher": "Al Jazeera",
+      "category": "World News",
+      "published": "2026-12-23T19:01:57+00:00"
+    },
+    {
+      "id": "9556645539e75958b204",
+      "title": "Where to Stream Clint Eastwood’s Biggest Movies - Variety",
+      "summary": "Where to Stream Clint Eastwood’s Biggest Movies Variety",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXZETThzRXVDcVY2NnNTMFJGWmplZGZWRzlCMGdpRTRwc0h2Vk14YXZHRmZZLXRyQUVVN2Q1RlJoeDByTnNSenpvX1Y2Y0M2R3FFMDlHaFBTa0VHcC1vMWJWSTBuTGVJTWRUODBpWEt5U3RrZGRlMkRqaXg5eE9SSkNyRldfR0dielc4cQ?oc=5",
+      "publisher": "Variety",
+      "category": "Movies & TV",
+      "published": "2026-12-23T18:58:00+00:00"
+    },
+    {
       "id": "0f10e70c3ab76ca1a6c8",
       "title": "Fantasy Football Start 'Em Sit 'Em: Week 16 lineup advice from Justin Boone - Yahoo Sports",
       "summary": "Fantasy Football Start 'Em Sit 'Em: Week 16 lineup advice from Justin Boone Yahoo Sports",
@@ -95,15 +329,6 @@
       "publisher": "Yahoo Sports",
       "category": "Sports",
       "published": "2026-12-23T18:53:03+00:00"
-    },
-    {
-      "id": "895c76aee2e75f7c7f9e",
-      "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
-      "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-      "publisher": "Reuters",
-      "category": "Economy",
-      "published": "2026-12-23T18:39:18+00:00"
     },
     {
       "id": "e50546a6ec2ba06f4292",
@@ -115,15 +340,6 @@
       "published": "2026-12-23T18:33:14+00:00"
     },
     {
-      "id": "8d49a0d2b7cbc9e5e4fc",
-      "title": "Middle East and north Africa - The Guardian",
-      "summary": "Middle East and north Africa The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mUXo4RzBTYnBSblRjT0IyTFFSSWE0b2ZyQlR6RHVPMGdMd1dHTDhYTGxsXzQ4MERJUTNsV2c1YzVxQnA1VFBEc0VlYmgtcDBzSFUtZ1JZWQ?oc=5",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "published": "2026-12-23T18:31:41+00:00"
-    },
-    {
       "id": "a3206597c9762800b102",
       "title": "'They're Meant to Work on a Level That Appeals to That 10-Year-Old in Us' — Doomsday Director Says 'People Forget Sometimes' That Avengers Movies Are for Kids - IGN",
       "summary": "'They're Meant to Work on a Level That Appeals to That 10-Year-Old in Us' — Doomsday Director Says 'People Forget Sometimes' That Avengers Movies Are for Kids IGN",
@@ -131,6 +347,15 @@
       "publisher": "IGN",
       "category": "Movies & TV",
       "published": "2026-12-23T18:29:57+00:00"
+    },
+    {
+      "id": "15ae1bb6706b2231348c",
+      "title": "Hasina’s spokesperson tells NDTV party leaders are booking Dec 27 flights to Dhaka - bdnews24.com",
+      "summary": "Hasina’s spokesperson tells NDTV party leaders are booking Dec 27 flights to Dhaka bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FN3IyZnNSeERLc3NqdG1xQ1lmbUNPZ3loNEdLVlZGY09SNTByUWJQdURlVFA4ZE5zV0F2bjh4ZVlhQm9HV2NxY0ZTbjR4TFZ5bUlPSg?oc=5",
+      "publisher": "bdnews24.com",
+      "category": "Bangladesh",
+      "published": "2026-12-23T17:54:00+00:00"
     },
     {
       "id": "38a78b493dd77e894bf4",
@@ -142,13 +367,31 @@
       "published": "2026-12-23T17:50:00+00:00"
     },
     {
-      "id": "9b0b015c5a41d2a4717a",
-      "title": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t - The Hollywood Reporter",
-      "summary": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTMtMmc5SGQwalNXRHlNVTNzb0V5UGUwckdhRWlKWlRhQnJ0SGVUclIxZlFPWHpHTFk5eWNEX2ZFeHI1NHJid3QxTjJmUHdBVldPOWU0RnM0cTFWS1lQZmI1ZEtUWE1ieFZNbVlFNFJtV0p1blVabC1GMEplNVI4UnJtYkpWZWxQMUk0STYyMEFwbkZjUGRobjBzZU9pZHpUMk1HbnhWVTYyYVlDOW00RHlOV0dSQlhGc0Y2Rkpn?oc=5",
-      "publisher": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "published": "2026-12-23T17:32:03+00:00"
+      "id": "ba0656e2c4951a4c95ff",
+      "title": "Tech, Media & Telecom Roundup: Market Talk - WSJ",
+      "summary": "Tech, Media & Telecom Roundup: Market Talk WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObl9kazlPSGJJeGJ1aHRkbEg0em1PRms4RFNJcGRMWTZRZlNvbWpIcDRBNXRCNnB0RENtR3ByaTZvMnpXdF9SMW03OHE3SnRSVm9hRE5aZ29KWGVacnNvdnRYN1plaWlrY0NPa2szM2VmdVlMTC12TTBnbXpFUVE3RkNB?oc=5",
+      "publisher": "WSJ",
+      "category": "Business",
+      "published": "2026-12-23T17:26:00+00:00"
+    },
+    {
+      "id": "64d05fe476793545e688",
+      "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
+      "summary": "Transfer Centre LIVE! Football transfer news, updates and rumours Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5",
+      "publisher": "Sky Sports",
+      "category": "Cricket",
+      "published": "2026-12-23T17:25:53+00:00"
+    },
+    {
+      "id": "c537db2f92791b9e4e9a",
+      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues - Science Daily",
+      "summary": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGaEhNalc4bnNzNk54ZEQwdm9zTkNVTmUwbVhVTF9CMVFxZ1FGR1gxQzV2bFdfcklZRHZqY0FJM1dyRmlydHh6RE94U3VwZGxoWFFjak9zT0xBOVlleHlPY2wxclRnWjdLaFhwVTZ4WQ?oc=5",
+      "publisher": "Science Daily",
+      "category": "Health",
+      "published": "2026-12-23T17:10:45+00:00"
     },
     {
       "id": "99adcf7aa3d661ec7093",
@@ -176,6 +419,24 @@
       "publisher": "Rock Paper Shotgun",
       "category": "Gaming",
       "published": "2026-12-23T16:58:10+00:00"
+    },
+    {
+      "id": "6097d91e66c5da6cac4c",
+      "title": "Remittance inflows rise 5.2% to $16.17bn in FY27 so far - Banglanews24",
+      "summary": "Remittance inflows rise 5.2% to $16.17bn in FY27 so far Banglanews24",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FY2RQc2sydzNHb2xZOEo2ZThzaTNNc1RzNGZXUXFzQkQxWWRTcEpoNVdBemdUdVMwVnhjemh0VkhPeHhiLVhPQ3NsNzd2M01ucEJTRU1jbDlYaG9ESWQ2Zm91MzJ2NVkxVktR?oc=5",
+      "publisher": "Banglanews24",
+      "category": "Bangladesh",
+      "published": "2026-12-23T16:57:57+00:00"
+    },
+    {
+      "id": "e45eab6770a7a0eb9f38",
+      "title": "Russia-Ukraine | Breaking News & Live Updates - AP News",
+      "summary": "Russia-Ukraine | Breaking News & Live Updates AP News",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
+      "publisher": "AP News",
+      "category": "World News",
+      "published": "2026-12-23T16:47:38+00:00"
     },
     {
       "id": "b17b0268cfaa48df8851",
@@ -230,6 +491,15 @@
       "publisher": "The Hollywood Reporter",
       "category": "Entertainment",
       "published": "2026-12-23T16:17:59+00:00"
+    },
+    {
+      "id": "f91a076765fd4142c266",
+      "title": "10 Best Netflix TV Shows Of 2026 - ScreenRant",
+      "summary": "10 Best Netflix TV Shows Of 2026 ScreenRant",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zSFhkTk9IWFNBNDVZZmNfUzI1M2t4bG9rakhoanFyQm9TTVd2Z2hGTk9YWlBNVlM2bkpXSWxpSVVfWC1XZ1J0WFRXT3Y5dnNaSy03cVl2bWNacmhYYlFjLUVhemo?oc=5",
+      "publisher": "ScreenRant",
+      "category": "Movies & TV",
+      "published": "2026-12-23T16:00:20+00:00"
     },
     {
       "id": "f216f514ccb4c7d671f9",
@@ -313,6 +583,15 @@
       "published": "2026-12-23T15:40:00+00:00"
     },
     {
+      "id": "f698e4acde8f6d0c3d73",
+      "title": "The Stock Market Winners and Losers of 2026 - Investing.com",
+      "summary": "The Stock Market Winners and Losers of 2026 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzRCMWNqOENqamh3d3p3dDd3bVNGTk9jZ284a2pyVnVrX2tGUkRibjZmOXc3RlpQbEg0VWJXTmF0TnIzZFlsbE1jekEzRXppVUtGU3gwTVlSRHozVXdNMUVqX1ZqcmN3eWxQZUJ2MTNGT1BLcE53VmdJQlNmTjNrdTB3UmhmQmY1bVZfSlVnOXBIQQ?oc=5",
+      "publisher": "Investing.com",
+      "category": "Markets & Finance",
+      "published": "2026-12-23T15:36:42+00:00"
+    },
+    {
       "id": "13420c3c296d24c5aac8",
       "title": "THR Charts - The Hollywood Reporter",
       "summary": "THR Charts The Hollywood Reporter",
@@ -358,6 +637,15 @@
       "published": "2026-12-23T15:29:00+00:00"
     },
     {
+      "id": "d26e6a9c9ec8058ecc96",
+      "title": "Bangladesh seeks suspension of Indian freight trains via Darshana - Dhaka Tribune",
+      "summary": "Bangladesh seeks suspension of Indian freight trains via Darshana Dhaka Tribune",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzlPbEhLM2NZRklvY0pHRW9ibjJqdW4xcWZxc1dmblNMM3lLb3lwZEZWeV9rdDJnR3RwYlAzYkpmTVZCbDNQbm1fXzZuRFRrUThLLTk3X015bEMzVnpCTGVseldZU2hXNmhsWXI5aHU4OXB3cTVya2hEM19fTHFkTkVtUFZYcmVsY3Q3LXJmZ3NYUl9wZm42QkpLVnpuc0VKNDdLdzNFd1VQdkQ30gGyAUFVX3lxTFBNQ3BQX3RuYndUQU9KcmFNcVQxdWRsV0VjZ2NGQl9oYVhHVVRWQzRla1dnVXV2blBLRmJ5ZWtCd1pHQ0Yzbng2dEJpM3JmR2ZvMXJRejAxd0l2SUt0cXBJVE5vZzRVQjNNZll1ME5yaUhDZ05qUkRyclM1djZ0UU1TRTNheTJJeFY3QkJXd1NSTnBLU0R1d2hFVE9vRHRXR2ZrX1J0U005YWlzOTM0ZzVYYXc?oc=5",
+      "publisher": "Dhaka Tribune",
+      "category": "Bangladesh",
+      "published": "2026-12-23T15:28:57+00:00"
+    },
+    {
       "id": "870de053dfe063fb9e44",
       "title": "Trump on chip-export controls; PCE data ahead - what’s moving markets - Investing.com",
       "summary": "Trump on chip-export controls; PCE data ahead - what’s moving markets Investing.com",
@@ -376,13 +664,13 @@
       "published": "2026-12-23T15:22:30+00:00"
     },
     {
-      "id": "4bdbbe8041335074eebf",
-      "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif - The Guardian",
-      "summary": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdnRDNGtsSWJJbXNTeTlYYzItVzNHTE1EWFYxQWZKTDg1b0tUNmpMYWNpZ3NJUlpGbVZ6NHdfS0RNS3I4UHhhRnhRVVVySzlRcXV0XzFwOC1RTHVZYlJYQ2pIRlBRN3VmZHNsbTRRNlliNmVKeHFmLUhTeEZzODRfbUNNcjhHVTI3M21OUHViZzNFalBZdEJyOEhxQVNMMnJXVms1NEh4Z0hMQ2RuTFhTcFl3ZExlM0ZHYjgzVzA2S3ZmXzJ1azk3bmNnTlpXT3hsQllOZDQ5R0VjQ3hNR3NpcUlsNlh4Wk5oUlY3VUt4bzgzNUNzT3BlQnR2SDJGQmtDYUNMbTFCNWZxSUdZYzJiVjI4TQ?oc=5",
-      "publisher": "The Guardian",
-      "category": "Entertainment",
-      "published": "2026-12-23T15:20:00+00:00"
+      "id": "33efeb8d39b6752d545e",
+      "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold - Phys.org",
+      "summary": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13SjZGSkYxbGl1dHF0dHNta2ZhVTFvZ3VjY29ybEp2Uzg2NVoyMEVRUGFrbHgyblFyZVVXSUU0QVRXZHBlLW5NMmkxWVRvT1YzWGYwaWhyN2tiSy10V1BWSF8zWWc0c08wU3hlOGgwN3F1akZh?oc=5",
+      "publisher": "Phys.org",
+      "category": "Space",
+      "published": "2026-12-23T15:20:05+00:00"
     },
     {
       "id": "f08e23b617cc33a55099",
@@ -401,6 +689,15 @@
       "publisher": "Universe Today",
       "category": "Space",
       "published": "2026-12-23T15:11:00+00:00"
+    },
+    {
+      "id": "91c663d724858851cad5",
+      "title": "A target on Ackerman, and an old problem for South Africa - Cricbuzz",
+      "summary": "A target on Ackerman, and an old problem for South Africa Cricbuzz",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTnh1NVFicGl3TDFheDlNUEhBeW9XUl9nRk9UUW14V3FNX2lxS0VVS2tOQjhyT1dfQ3NMYlp3ODFXWDFkMTFCZ0VYZmljVV9WV0tMRUZIdW12WG9UMGc4OWZHeVJnN2pMWnVXV0ViS1RiTVR3bVd2djZvQTBpME01dzZpMzd5aXFCYjVacVJIWXo1T212MzVTNmx2b0pxbjhxcWJF?oc=5",
+      "publisher": "Cricbuzz",
+      "category": "Cricket",
+      "published": "2026-12-23T15:09:51+00:00"
     },
     {
       "id": "efdf1449646689d86408",
@@ -448,6 +745,15 @@
       "published": "2026-12-23T14:58:00+00:00"
     },
     {
+      "id": "ffdee820675cd19eedfa",
+      "title": "Ollie Robinson nearly quit cricket after being frozen out from England but admits becoming top-ranked bowler is 'surreal' - Sky Sports",
+      "summary": "Ollie Robinson nearly quit cricket after being frozen out from England but admits becoming top-ranked bowler is 'surreal' Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa0VjdVZPOXg3anZBc0dDUnBzb3JPeG9NeVVJVU1fNjJ5VHplM0lCc3ExS0ZIUm1vbFpKenI4WlpXaW9jelBsczdHZlc5a3J0eHRMUXRMWTdPb3RtcU5CTkhoWlVBVmlnbGN0Smw4ZXhYN1JEeWJMUVBYRWFEWkZ3UjhRZ1NOelV3ckhYbVlfbHBOQ0MydzRaTjVVek4yX2Y0dlp5bC1RMndsQm93V3Vrc2ZHSUtNZFROZG9XVFFQcE9wcFhTN3gxRVpQMVdjWXBSLUQ4ajlZOURJa3hpV3RxV1REQ3FoNEJwWGE0cEpfRnhQT3cyN3o3Q0dwTQ?oc=5",
+      "publisher": "Sky Sports",
+      "category": "Cricket",
+      "published": "2026-12-23T14:55:26+00:00"
+    },
+    {
       "id": "6b73adb17c42eada2d74",
       "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
       "summary": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target AP News",
@@ -464,6 +770,15 @@
       "publisher": "Phys.org",
       "category": "Science",
       "published": "2026-12-23T14:46:19+00:00"
+    },
+    {
+      "id": "ec301f22c0ade9ccb8ad",
+      "title": "How the British Royal Family Is Stealing Harry and Meghan’s TV Crown With a New Streaming Push - Variety",
+      "summary": "How the British Royal Family Is Stealing Harry and Meghan’s TV Crown With a New Streaming Push Variety",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2ZWdjJqM25aOGIwdUpGOEM4Tk1KbjFRSXpNYVlKVDFraWZsMTFtZ2VyNnVkLXlQWUVCZU52TDlxRkJBMVIyQmtnd0s0TFNFQktpUzQzaGdqSmlfUTFRaEJwbHlVX1hHdGdMc1VvSDBJdGxicHVJWVhpaUVVa3E5NWI1TFRFWXUxVHdONVVqMTNxd0JyclQ5cnpLS0RPOFRFQTM5VTBWZ2ZiS28?oc=5",
+      "publisher": "Variety",
+      "category": "Movies & TV",
+      "published": "2026-12-23T14:43:00+00:00"
     },
     {
       "id": "8bf1d2f54c0ee26e7b76",
@@ -547,6 +862,15 @@
       "published": "2026-12-23T13:49:38+00:00"
     },
     {
+      "id": "caf58e5c9e66c07f44be",
+      "title": "Shreyas Iyer beats Ishan Kishan to India captaincy after VVS Laxman's intervention: Report | Cricket - Hindustan Times",
+      "summary": "Shreyas Iyer beats Ishan Kishan to India captaincy after VVS Laxman's intervention: Report | Cricket Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR3YtMkVxMjJ0MWRXLUxiQWhUdFVaY2hqaDk4cXkyaTZ5T19ScEhpQWptSmVlbnhOTm9qaGtZN1c1MGJHUWk3Y3BPVnNPVVZ2dWFBdk9VdWg1Qjd5Si1mZnQ1QWpGZTZpdlhZeENNdHVLTWpJVTdPNjNlNUVBeTA0Y2RaNXJOMWF3dWlOcXlCUTN4aFJMUEJvaGFad1VHQjRmRGtqZ09Xa3lfWGlKMzdLY3NQNUdCaWtvbmFJenN0ZWhVTDRhLThVU1k4T3RleW5aMnVHcXVwTUzSAd4BQVVfeXFMUEF2OE8zd1JOUi13WGI0a3ZTd1VXa1JiMko0SUw5Nlg4SHA5OFFrWmYxVV9IY2ZnbVk5WlE2TnZ1OXhMeWV4ZWc0SXpDWVNyN3Z4NnJyZDF2NWRWUVk2Z2lXOXh1LVZfdkpmU19FTXJHS0t2ZHZ5QW5wWlBrSHRSVW1aa1QzQTBoUm5taTFuMFV2UFFJMmxxc1ZMOWFjZlViaHJIMDVBMHBvUnNtc2ZSMTN1XzliUkMtSjJIdkl3OUFzRDg0QV9EX1FlUk9ac1FNbDQwU1VUeUpnLVFiVkx3?oc=5",
+      "publisher": "Hindustan Times",
+      "category": "Cricket",
+      "published": "2026-12-23T13:49:30+00:00"
+    },
+    {
       "id": "6250ced1ccf4de561746",
       "title": "Inflation gauge closely watched by Fed rises 3.4% year over year in November - Investing.com",
       "summary": "Inflation gauge closely watched by Fed rises 3.4% year over year in November Investing.com",
@@ -563,6 +887,15 @@
       "publisher": "Financial Times",
       "category": "Business",
       "published": "2026-12-23T13:37:25+00:00"
+    },
+    {
+      "id": "9dcb65c019b312c0b32f",
+      "title": "‘Government money coming into it’: Mark Butcher questions PSL’s mega contracts amid clash with IPL | Cricket - Hindustan Times",
+      "summary": "‘Government money coming into it’: Mark Butcher questions PSL’s mega contracts amid clash with IPL | Cricket Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbUE1TmhEYUNxUUpRcGwxeHhjN1h2eE9lVGlmZHgxbjJPSDQwSDh1bThveDlsV09qR3JWT2xqRWoxMjRPSS1sbk9VQl84bVd6SXpzSHE2TnRsOUs0MERnODk3NkRYV0w2WFVZNl82cUZ0WFU2SEhqWkYzOUlGM2dFRy1vNEdMT195aTFyT29KU1ZCZEdJVVl4M05pSHdISExlZWx3a21TTkpoR2d1NWc0Y3BjYXpodEZwaE1iVEpNS0RYTGR3dDZiakVHZGtmbDNvWllEaUh4T1o0eUthQzMtYmh1UjFER2ZjUnJF0gHwAUFVX3lxTE8xUG8wd3pFRG9lTnJHV3ptSkRSV3FNaXZiSl91T2FiNkRnRGFmbTI4elVPeTlBSTFhTHk2dWhPUjBWR0pfOS0yRU9ydldtLVRCRUg1SFhIQ185WGZmODQwU0t5b0tOcEJLVUo5Tk0wbkRhY3VHUDQwbUlNckpyYWxqWVZ1aW85MHV0eVhHN0NibVhGNFBIbG9LYUhiVG5XTUFDSXgtTWMxZllBWkFocWpidEZfT3BXVHh2SHVkMkM4S1doZEMyOGNja3JFV0VRdFRqc0NTVGVhb201cWdjREk4bWRkRUlqbTFTaXVkYUhwUA?oc=5",
+      "publisher": "Hindustan Times",
+      "category": "Cricket",
+      "published": "2026-12-23T13:36:20+00:00"
     },
     {
       "id": "0b1bbb7dd660e6cdadcd",
@@ -664,6 +997,15 @@
       "published": "2026-12-23T12:30:32+00:00"
     },
     {
+      "id": "1ba31774c278480a7848",
+      "title": "Federica Brignone's final race set for Cortina: \"One last time\" - Olympics",
+      "summary": "Federica Brignone's final race set for Cortina: \"One last time\" Olympics",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVowbVZzbmRmWVlTRWtZZGlzWmNOc3dMMzY0MkQzSTIxM1lnZ1FjSW52azFZUS1HYnp1Y2FHVHdldGVLR3pJYVRWVXBnbmhORFlTOFZmeVExOEMxMXRGdXlzSGJGcHdmYmxTbi0tWXdCWWJaTU8xVE1mMFU0NlhkVlhvZHppanVrOW40VDQxQjdPbEd5Q0hlR2Q5MjY?oc=5",
+      "publisher": "Olympics",
+      "category": "Sports",
+      "published": "2026-12-23T12:24:00+00:00"
+    },
+    {
       "id": "9d7fcd080e97cd13b260",
       "title": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood - The Guardian",
       "summary": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood The Guardian",
@@ -671,6 +1013,15 @@
       "publisher": "The Guardian",
       "category": "Politics",
       "published": "2026-12-23T12:11:00+00:00"
+    },
+    {
+      "id": "f1a42f6c75d6c779ffc4",
+      "title": "Why You Might Want to Rethink Sleeping With a Noise Machine - National Geographic",
+      "summary": "Why You Might Want to Rethink Sleeping With a Noise Machine National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjJWaVd0OWV0T2tQaWRIRnNoRHl1ajVIOTdCa0pDenFQdVRhckUyaHhCRTFHWjVLVEFBd3Q4dkt5dmNDbVFHcW4wb3pxa2lzTW5HLXZkUHV5R0ZnMXNJRlVkcmxWZWxjUkNEcUtndTFSOHpsU2hZTmZlalNwS1g4WnkwOA?oc=5",
+      "publisher": "National Geographic",
+      "category": "Environment & Climate",
+      "published": "2026-12-23T12:04:34+00:00"
     },
     {
       "id": "e0a9fa7faf33c776ca54",
@@ -754,6 +1105,15 @@
       "published": "2026-12-23T11:09:54+00:00"
     },
     {
+      "id": "a96855588235fdaa39f4",
+      "title": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward - Sky Sports",
+      "summary": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUjRISS0zOGlXT1FjTndOZ0dCMlkwSl9jN3VHNVV0YUxUZ1BjR3hVOE5zaWJrTG02XzlYa2R0aU5CLS1DdXhvcDE1RFNDS1BCQmt5UWF4ekMwa1BxRElaaW03clNFQnZJb2c2VGdCbU1fcm5Zem9fMFhSbnJrY1l4azYzYVdhNmdKNFQ3aFppV3RMUDRXN2FjZXVzNFFhQU1aUU9OZUktZlVZbGo5MGJyRXkxQVVpSjVXR3AtYTFtdVBMSkFvUWNWLU5FSllac1lhXzhUSGVVaGI1OG9ZOE1idV9sdkdjeDBXeXNz?oc=5",
+      "publisher": "Sky Sports",
+      "category": "Football",
+      "published": "2026-12-23T11:07:38+00:00"
+    },
+    {
       "id": "938a299c6ea2ce8a82ea",
       "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival - Video Games Chronicle",
       "summary": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival Video Games Chronicle",
@@ -790,6 +1150,15 @@
       "published": "2026-12-23T11:00:00+00:00"
     },
     {
+      "id": "4a06e986651256826f05",
+      "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began - Business Insider",
+      "summary": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVNRQlFmRXBGdG96WTRxWDFGa0JyTmlDcF9ocENsZFYyanc3TGUwakVhZGJuTXRUWVYtb3Azd25VTUtWV2VMYVZFaG05ZGR3cko3bGRGdVE4bExGMnVrcWVfZnNNRmljWTRsRU5sTExYVC1YR1B3aUhIcWUyZGNQTzFXZTczaDNBUHFhZlVHOTFHQ2VfM0o2c05JYWtlYkJv?oc=5",
+      "publisher": "Business Insider",
+      "category": "Business",
+      "published": "2026-12-23T11:00:00+00:00"
+    },
+    {
       "id": "883f4e25939d5fb89af3",
       "title": "Hate Christmas Movies? These 5 Films Are The Perfect Antidote - ScreenRant",
       "summary": "Hate Christmas Movies? These 5 Films Are The Perfect Antidote ScreenRant",
@@ -806,6 +1175,15 @@
       "publisher": "Goal.com",
       "category": "Football",
       "published": "2026-12-23T10:49:12+00:00"
+    },
+    {
+      "id": "5f05aef6bf4035f7c4f1",
+      "title": "Financial services giant Voya discloses data breach affecting advisors - BleepingComputer",
+      "summary": "Financial services giant Voya discloses data breach affecting advisors BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlJLRk01dWhkUGtTS192bnRaNEdoUHdTV3JOZFFtcEZiT1pHTllWMk9BZEQ1SzZScWdEaDNDU1dzMUs3NzZDWEp1X1BvOFRiRVZQRC14cjBGRjUzV3VlaVJxMDI2YnFINlFPMU50clNfTGU4MGVhWDZITjVJNTFsS09FY3RMa2xkcW5WTWpQMGVCTy1JOHhzVHhyeW9nam1QbjJPQlFydWNVdUdqeDZZVmNYdjJDSFFH0gG-AUFVX3lxTE1ZaE9ieTNQNDVmcDh5VkpuWm1Hd25nN2ZXc3hlZlAwRExDclltX2RXTG04d01ZWkNzTXdpeUQ1OVpla3RXdWZQXzVuSnA0dVFmV1BqeVBLYU1JRVhqSDk2YXRKdmdvNVJVd1VYODVuQXM0ak9tQXNSYXJpY3NqbEFlY1dGcmJtM3NacjdBbHg0VTkwRzdkRjB1NmZFeFpEdktOVzFzUGxjUnYtSUlfLXBWX0RrVDBnM1UzQVdPTXc?oc=5",
+      "publisher": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "2026-12-23T10:40:05+00:00"
     },
     {
       "id": "4630e6933fccfef6b2ff",
@@ -997,15 +1375,6 @@
       "published": "2026-12-23T07:51:52+00:00"
     },
     {
-      "id": "326ca53b3d66d0b7d688",
-      "title": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title - Sky Sports",
-      "summary": "World Darts Championship 2027: Schedule, fixtures, results and order of play from Alexandra Palace as Luke Littler defends title Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWFlRZ3dXQjZRRm42RWtNcGVqZ185eFdydkRxYWU5dHpZT18wbkN2c3ZkVGRpbHRUZVZQUWtGTmZYd0ZEQzBZZy1ZQjNmSm9qNFhVUjdZMVpjSGhxdjVTbTd0ZlljZmlpMlphWEpUaGtUNkJWMmhDcTFDV3ZmUGNGLXdHdzQ0RnpCeFMwc1ZWLTdOc2JMaHhtNWlfN1VOaFN6Z3BqeHVaYWVtNXhPSEtsOTFHMXl6Q0pHVzJ6TDZPcFBvTVNPNHVtV0w0YVVfUGxNT0ZFZ0hvTTFWcV9LcnhuUmZLTVRaRS12QmU3dXIxZXN2VFZPUFc3b1BwSC1rNmZ0?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Sports",
-      "published": "2026-12-23T07:43:05+00:00"
-    },
-    {
       "id": "c10854973532c6c61c44",
       "title": "Vaibhav Sooryavanshi Breaks 15-Year-Old Record With Debut In India - NDTV Sports",
       "summary": "Vaibhav Sooryavanshi Breaks 15-Year-Old Record With Debut In India NDTV Sports",
@@ -1094,6 +1463,15 @@
       "publisher": "Investing.com",
       "category": "Markets & Finance",
       "published": "2026-12-23T06:29:48+00:00"
+    },
+    {
+      "id": "cd841e3404f5ac86ecdc",
+      "title": "Where the longest queues are for EV chargers and how to avoid them on your Australian summer road trip - The Guardian",
+      "summary": "Where the longest queues are for EV chargers and how to avoid them on your Australian summer road trip The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdGJPWE5UdmxZc0tCR1VEbUQ1cFZtY0NoX3VwZ3UzRzRiZ1VYYmFFcklweVhiR3BBcklTaGYwMlc4Tm9sVzdkRi1zcFVEclJFRFliaGVtc0VCNHVVQ2pPcFloMHdORTY3RWFSVGxvb0laaURGekEzcnFMMlFxbVVlWFhTQXF4eWt2NFdVbVhBSDlyX3pFSk1DbmZfM21XajVST2Z0M2tRb3UyakNzYWNyWFdLYXZCNW90YXZ0LUROYUlySGpfOXRrZTE2eEdMcVA1V0hJOEVWQlZmSm1ZckRXb2VZcjQxeFdEQXc?oc=5",
+      "publisher": "The Guardian",
+      "category": "Environment & Climate",
+      "published": "2026-12-23T06:19:00+00:00"
     },
     {
       "id": "07f448bf976c3e462f5e",
@@ -1240,6 +1618,15 @@
       "published": "2026-12-23T05:00:13+00:00"
     },
     {
+      "id": "12421bb94a332ed5d965",
+      "title": "Merz rejects joint federal-state working group on banning AfD, says states can act alone - DW.com",
+      "summary": "Merz rejects joint federal-state working group on banning AfD, says states can act alone DW.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT01ycXNZM3licXJzTlcwTk8zWEVpbWUxa1VWZXNmcDh0NXJLWXpjdGFGMGdxU1ZOd2otLUsxMUNwenRkeFBCWWpXejRVM3ltcTdfY2U0VnlaaVo3cmF5RlRRaWFFd1AySVljSW55dXV3UzhPaWZwaUpJaVlyaFBaVHhYS0YtUkFrTjk1VGE0LXUzUThGRlE4?oc=5",
+      "publisher": "DW.com",
+      "category": "World News",
+      "published": "2026-12-23T04:55:44+00:00"
+    },
+    {
       "id": "1500e3b6544a5ccae714",
       "title": "Canadian hockey players to wear generic jerseys at men's, women's world juniors - CBC",
       "summary": "Canadian hockey players to wear generic jerseys at men's, women's world juniors CBC",
@@ -1256,6 +1643,15 @@
       "publisher": "People.com",
       "category": "Entertainment",
       "published": "2026-12-23T04:54:12+00:00"
+    },
+    {
+      "id": "aed55dac9160e48184ca",
+      "title": "The 8 Best A24 Movies of 2026, Ranked (#1 Is a Masterpiece) - Collider",
+      "summary": "The 8 Best A24 Movies of 2026, Ranked (#1 Is a Masterpiece) Collider",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51d2djY2txRGNvMk9CdEVuOUxUUzdqeFV3QW13UnNYbXFqWHI1RTEyRDlHVWpvakhDX1E1QmtJWTB3UXdsM1FlMmY5NnFQbWhKaFo1SjF4NXVtV29NRVE?oc=5",
+      "publisher": "Collider",
+      "category": "Movies & TV",
+      "published": "2026-12-23T04:48:00+00:00"
     },
     {
       "id": "977e3415f48b768ae771",
@@ -1276,6 +1672,15 @@
       "published": "2026-12-23T04:40:10+00:00"
     },
     {
+      "id": "2ebde13b7ddc0a75c2e3",
+      "title": "Sydney Sweeney’s 110-Minute Hulu Western Thriller Is a Streaming Must-Watch - Collider",
+      "summary": "Sydney Sweeney’s 110-Minute Hulu Western Thriller Is a Streaming Must-Watch Collider",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUoxZjRNbkp4Y29DMkdET2lab2IydHRMWlhTY0pleFZ2eDNRTDlkMVZ5Yi05Qmt1UXlaQ1FLV2JWZlNPMm5QR3cwWG5kdTFiQ1QxMl9oUzBIZ3Q1WXJJYmRrME9SdzlpZ0RCUFVVZ0d0NW9CNEJ3WjRUcXlWTm84aDZjRk9BbzktMndmNHhZd2t2b1gyRjZZ?oc=5",
+      "publisher": "Collider",
+      "category": "Movies & TV",
+      "published": "2026-12-23T04:19:00+00:00"
+    },
+    {
       "id": "69850181565f9ab80605",
       "title": "Chinese investors pile back into US stocks - Financial Times",
       "summary": "Chinese investors pile back into US stocks Financial Times",
@@ -1292,6 +1697,15 @@
       "publisher": "Cricbuzz",
       "category": "Cricket",
       "published": "2026-12-23T04:02:24+00:00"
+    },
+    {
+      "id": "5971ac54380151528926",
+      "title": "Eagles facing difficult Saquon Barkley decision after latest injury update - Yahoo Sports",
+      "summary": "Eagles facing difficult Saquon Barkley decision after latest injury update Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0U3R1lWQ01oSExvUEg2R2paZjdnS2txbGhJal8xUnc1SGs1RkJkaDN5RzZ3c0pUdVBJMGstSzZQTUZpV0Y4Wm1aZ0V4ay1HYm9jTFh5V1dPb0F3OG1xeEp5MUtNb3VFd0tVM013c0M0SWp4LUNkSzdfdDl1T2xYaUV4U1h4VkpjLUVjRGlZQl9IQzBFcXc?oc=5",
+      "publisher": "Yahoo Sports",
+      "category": "Sports",
+      "published": "2026-12-23T03:59:00+00:00"
     },
     {
       "id": "86d4e3ee9ede6d79864a",
@@ -1456,24 +1870,6 @@
       "published": "2026-12-23T01:33:00+00:00"
     },
     {
-      "id": "aac855c0c1af5c78fa88",
-      "title": "SPX | S&P 500 Index Overview - MarketWatch",
-      "summary": "SPX | S&P 500 Index Overview MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XeEVlNWFDRE5uemlJYVlkT2o2STFwREgxMFJqeG1tSnNHc1RvbkpXRXVxdXNSRGdueHY3aTM1bmROaEJEZzBBWVFFRHN5UWloV1g0aVc2eHVQZUk?oc=5",
-      "publisher": "MarketWatch",
-      "category": "Markets & Finance",
-      "published": "2026-12-23T01:16:57+00:00"
-    },
-    {
-      "id": "a96855588235fdaa39f4",
-      "title": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward - Sky Sports",
-      "summary": "Man Utd transfer news: Ivan Toney among striker targets as United consider January move for Al Ahli forward Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUjRISS0zOGlXT1FjTndOZ0dCMlkwSl9jN3VHNVV0YUxUZ1BjR3hVOE5zaWJrTG02XzlYa2R0aU5CLS1DdXhvcDE1RFNDS1BCQmt5UWF4ekMwa1BxRElaaW03clNFQnZJb2c2VGdCbU1fcm5Zem9fMFhSbnJrY1l4azYzYVdhNmdKNFQ3aFppV3RMUDRXN2FjZXVzNFFhQU1aUU9OZUktZlVZbGo5MGJyRXkxQVVpSjVXR3AtYTFtdVBMSkFvUWNWLU5FSllac1lhXzhUSGVVaGI1OG9ZOE1idV9sdkdjeDBXeXNz?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Football",
-      "published": "2026-12-23T01:07:38+00:00"
-    },
-    {
       "id": "2f29b5780c368c4f4402",
       "title": "Video Game News, Reviews, and Walkthroughs - IGN - IGN",
       "summary": "Video Game News, Reviews, and Walkthroughs - IGN IGN",
@@ -1591,15 +1987,6 @@
       "published": "2026-12-22T23:20:04+00:00"
     },
     {
-      "id": "12c4db63464003b77f0f",
-      "title": "ACTUALIDAD - dw.com",
-      "summary": "ACTUALIDAD dw.com",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52SUUwMUhCWG1PNkphVXdiYjhKOGRVZjlFVF9TMGFuWGNob2tCc0FBQi1WM1ZCbl9WYjYwY0wxaHdkaDRlaXNxdGs3MW9lSDZQUUE?oc=5",
-      "publisher": "dw.com",
-      "category": "World News",
-      "published": "2026-12-22T23:17:18+00:00"
-    },
-    {
       "id": "f5e85fe3a346386c6432",
       "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid - CNBC",
       "summary": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid CNBC",
@@ -1654,15 +2041,6 @@
       "published": "2026-12-22T22:49:00+00:00"
     },
     {
-      "id": "12421bb94a332ed5d965",
-      "title": "Merz rejects joint federal-state working group on banning AfD, says states can act alone - DW.com",
-      "summary": "Merz rejects joint federal-state working group on banning AfD, says states can act alone DW.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT01ycXNZM3licXJzTlcwTk8zWEVpbWUxa1VWZXNmcDh0NXJLWXpjdGFGMGdxU1ZOd2otLUsxMUNwenRkeFBCWWpXejRVM3ltcTdfY2U0VnlaaVo3cmF5RlRRaWFFd1AySVljSW55dXV3UzhPaWZwaUpJaVlyaFBaVHhYS0YtUkFrTjk1VGE0LXUzUThGRlE4?oc=5",
-      "publisher": "DW.com",
-      "category": "World News",
-      "published": "2026-12-22T22:48:56+00:00"
-    },
-    {
       "id": "93d66dcc92af8ba365c1",
       "title": "Premier League transfer news: What every club plans to do in 2027 January window - Sky Sports",
       "summary": "Premier League transfer news: What every club plans to do in 2027 January window Sky Sports",
@@ -1688,6 +2066,15 @@
       "publisher": "Investing.com",
       "category": "Markets & Finance",
       "published": "2026-12-22T22:36:52+00:00"
+    },
+    {
+      "id": "4699a1dd124362f3d621",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records - BleepingComputer",
+      "summary": "Insurance giant Sompo warns of breach exposing 27.6 million records BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObE14YWdLODhxcjZaVmhQVjFRTVNqNWhRdEE5TDh2Zk1DaGRlaGZybHRZQUp4SDUzVDdrMXNidC1YOFI4Ty1nN3ZVWnZtUkEwVDVkT3UtemNNNDkyS2xuQU55MFhlS19Hcnp1V1lkbkpIc2lheExsQWlSLWVTcV9CNXJFTTNXZXVZV3VhOUpPYWdSaWQwRjZPRjRBa3dFamJpVFA5V3NBUm8zTEZGT19JNmFXVHTSAboBQVVfeXFMUGFIRUJRbk9aQlVXU2ZTeUhiSWpDVFJNbk44X1FKcHY5NU5PeGNLSzM5bnhTSU9WUXBGRzd4Rnp4b2EwdkJfZHlETkx2a3l6Nk5HOXEtR0lrNE5KQ3prMWwxLWFSbHZPSXAtRC1sT3hOVnotNUhsanZWeDlUWkZjUUk5TFdldnAwNVRsNDREZzJZaEJWdW5YS2c5UmhwM2tuV3l0bk9yd0FwZGU4TFNEOVRocGs5Q21zeVZB?oc=5",
+      "publisher": "BleepingComputer",
+      "category": "Cybersecurity",
+      "published": "2026-12-22T22:32:06+00:00"
     },
     {
       "id": "441579168e1b9b20de7f",
@@ -1724,6 +2111,15 @@
       "publisher": "IGN",
       "category": "Movies & TV",
       "published": "2026-12-22T21:45:32+00:00"
+    },
+    {
+      "id": "1f00f3ebba5774e3e5b1",
+      "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip - Fortune",
+      "summary": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUhQU3hDSFl3UlJ3cG1SUTNGNDRoOXVOaldPajZ3eHJmX2tvTE1vRGtuck5iWkIzQndSTUgxbEY3cGQ0N3dfZlZUUk1mMUFJSzBxMHFyV2NNcGM0bTBnaTdjbmFMcGk2NG16bzZJcmg3VGpEMXNpYko2ZmRodkptTEhhQ1NWTGFNX2haTEpqaEMwdzVtUVJIV3RoU1NJTlN5MFZLTnEyTXB5VFBOMERuRUYwakhpcUVfOFp5V2xHcmJCdTQ?oc=5",
+      "publisher": "Fortune",
+      "category": "Business",
+      "published": "2026-12-22T21:45:00+00:00"
     },
     {
       "id": "4c3d54f74e14a1cb4882",
@@ -1778,15 +2174,6 @@
       "publisher": "The Guardian",
       "category": "Environment & Climate",
       "published": "2026-12-22T21:15:00+00:00"
-    },
-    {
-      "id": "64d05fe476793545e688",
-      "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-      "summary": "Transfer Centre LIVE! Football transfer news, updates and rumours Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVdkVlNUdFpSOHJBeFZRaURCSmVRQVozM05xRTIxX0ZFWjdLQm1iWGlLcm5tLVFlRG10M2xjM3g0SUJFbGRld0ppMXNjN05KblBSVTZuSUdHMS1qWDJMQzRJaVI1elBmVG1KWWFQeHZja3VscDRaYnRjQmdRdmNRV0hxRnNzQ3I3dlVCQ251TGYxWnZJeGZaZHFraWxpTGRNaG5haVluQklnamtPYy1ZSlNSak1Ec1d6?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Cricket",
-      "published": "2026-12-22T21:06:16+00:00"
     },
     {
       "id": "bb3becfbf46a5b39231c",
@@ -1897,6 +2284,15 @@
       "published": "2026-12-22T20:09:09+00:00"
     },
     {
+      "id": "26ae530420508c766000",
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach - The Record from Recorded Future News",
+      "summary": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach The Record from Recorded Future News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pZ3BsY0l0S0h1RE5ZVzZwRmVmWE9temhFY0VvTW9yVl84VGFEbWJ3cEtvZFlkMXQ4bjZjbkxpTjhZckI1WHNnSlRoODBLSFNxcDlfZG5zS3IxdUdYTEs3OFNfcnVqODF2ekRwS0t6V1ZxNXRGaGZPZkVRYTZtNG8?oc=5",
+      "publisher": "The Record from Recorded Future News",
+      "category": "Cybersecurity",
+      "published": "2026-12-22T20:01:45+00:00"
+    },
+    {
       "id": "f4be705f61b49c6b1a8f",
       "title": "Country Star Clint Black Shares Sweet Throwback with Wife of 35 Years and ‘Favorite Duet Partner’ Lisa Hartman Black - People.com",
       "summary": "Country Star Clint Black Shares Sweet Throwback with Wife of 35 Years and ‘Favorite Duet Partner’ Lisa Hartman Black People.com",
@@ -1940,6 +2336,15 @@
       "publisher": "Variety",
       "category": "Entertainment",
       "published": "2026-12-22T19:50:00+00:00"
+    },
+    {
+      "id": "f326b551b445e3ce6ed1",
+      "title": "Mary Ann Bartels’ 2027 Market Outlook: How to Invest Amid Headwinds - Barron's",
+      "summary": "Mary Ann Bartels’ 2027 Market Outlook: How to Invest Amid Headwinds Barron's",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzcwdXcteWRwWm95a3A2WmtpRk9pY3pkcGRYRzJsQzBLSFlObmxJWG5SNHVVYTV0YnlfTG91ZmVGc2MwSGk4RXcyaElZZ1ZOWkxTMkJqcFZ2b1g4T3VrRFRYQ2JtVDZqSm5TYUphLTNqQXA2YW96d2d1TllDcmVQOUZzUndCSXUzb0RndHlzT3g?oc=5",
+      "publisher": "Barron's",
+      "category": "Markets & Finance",
+      "published": "2026-12-22T19:48:00+00:00"
     },
     {
       "id": "4313f03d344b08642862",
@@ -1994,6 +2399,15 @@
       "publisher": "Morningstar",
       "category": "Markets & Finance",
       "published": "2026-12-22T19:32:44+00:00"
+    },
+    {
+      "id": "a88d5e86fbe4dd6f2887",
+      "title": "I tested Voxa, a local AI voice assistant for Linux – and I’m intrigued - ZDNET",
+      "summary": "I tested Voxa, a local AI voice assistant for Linux – and I’m intrigued ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4YjR3TFNhelFOUGRreUZ5Qy0xREZIVVE1eGtpeEhPZDhCa0FZWkRERHBMNm1qVzFzMExUMlAzaVh4M0JYXzRvT1F5bjF3WUl2YkRabERuWlQ3Vkp2NThHZVZVOUtseXRCM1kyYS1MRW80TnNKcWhUQUlJZW1idw?oc=5",
+      "publisher": "ZDNET",
+      "category": "Technology",
+      "published": "2026-12-22T19:31:14+00:00"
     },
     {
       "id": "5b2e5958a76c395ae1aa",
@@ -2167,6 +2581,15 @@
       "published": "2026-12-22T18:17:42+00:00"
     },
     {
+      "id": "1cd2ab6fdd9e5ae1c807",
+      "title": "Kevin Durant blasts ‘heartbreaking’ loss of lifetime Nike contract. Company stock is down 50% YTD - Fortune",
+      "summary": "Kevin Durant blasts ‘heartbreaking’ loss of lifetime Nike contract. Company stock is down 50% YTD Fortune",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS01YRkszWFNHSk44WTBwMjRYZlNpbERXem0xUzBHRTBGbDdqSjNlTFFRMDRfSVp3VnN2c19DZkQ1QmxQcElwV2VTN2RoR0plVGU5VXBXVTVDWGR1WFFLdkp0MkpCd1I1ZzdEbXZLVEdQMURvajJVaXRCUUgtZGpKX1hCalh4Q0JvNnVHS2F6U2djenI4dG1jZ19B?oc=5",
+      "publisher": "Fortune",
+      "category": "Business",
+      "published": "2026-12-22T18:17:00+00:00"
+    },
+    {
       "id": "3e22a436abcd80f138fc",
       "title": "'Chelsea is my home' - Club legend Sam Kerr rejoins Blues from Gotham six months after exit on three-and-a-half-year deal - Goal.com",
       "summary": "'Chelsea is my home' - Club legend Sam Kerr rejoins Blues from Gotham six months after exit on three-and-a-half-year deal Goal.com",
@@ -2183,6 +2606,15 @@
       "publisher": "Reuters",
       "category": "Politics",
       "published": "2026-12-22T18:10:15+00:00"
+    },
+    {
+      "id": "1337d723f1538429e760",
+      "title": "Opinion: What ‘Trump accounts’ can teach children about investing - MarketWatch",
+      "summary": "Opinion: What ‘Trump accounts’ can teach children about investing MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWUzZnp4U2FiYUlBSzZuZGN6bjk3Uk85N3FVRmJsUXFGeVRpZ1pSTk95RDAxcGZLZUNBdGh2dk5XVXZCcUt3ek4zSDV4djZFX09UM2w3Uy1BZmJxQllMSWxLeEZTUnE5THpKN2pOdDBhTzh2NEVqYmZTRk03Z3F2VWlTWEhtY2hHdWxVenh5VW1zWExtUnZhVkFnWUFrdw?oc=5",
+      "publisher": "MarketWatch",
+      "category": "Markets & Finance",
+      "published": "2026-12-22T18:05:00+00:00"
     },
     {
       "id": "d6dd3721c763a4d94618",
@@ -2345,6 +2777,15 @@
       "publisher": "BBC",
       "category": "Sports",
       "published": "2026-12-22T16:55:30+00:00"
+    },
+    {
+      "id": "3968e39ca36820b8decf",
+      "title": "What Frankie Valli Told PEOPLE About the 1980 Deaths of His Daughter and Stepdaughter - People.com",
+      "summary": "What Frankie Valli Told PEOPLE About the 1980 Deaths of His Daughter and Stepdaughter People.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0ZHUENxM05BbFlTeUFFSjJCeGI2ZDFIYnlJQndhOUN3TmREcmY3X1F6U3AwZzJYTS1hWVNpVmJKWkdTMDdjUFdnY3FEaWRwOVlDRm1zNWlWMG5ObUdITlhWS05ob29iRG9XMHBGQkFGMEZxVFVuZWF2bDFwQXBkcUwyb0JqUTExaGp3aGd6YkJiTHV2TXJOUURxYUhvS3BWVThYUHZXMC1vejZJUzBQV3JLUQ?oc=5",
+      "publisher": "People.com",
+      "category": "Entertainment",
+      "published": "2026-12-22T16:48:17+00:00"
     },
     {
       "id": "420357b16d865d9a931f",
@@ -3013,6 +3454,15 @@
       "published": "2026-12-22T13:37:13+00:00"
     },
     {
+      "id": "6cb22e5d64b3f810dc34",
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks - SecurityWeek",
+      "summary": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWE1SMEVNS3NFMHNRU093V0ZONzNnWjBRLVhkVjZYQlpzNUI5cktnZlpuT3ZJaXhYQllXVGwxSzBOSDhGRkdOLUZwUjN6elc2eDNCUlZ6UU5ZZHJQMlMtX0dmOHBOOW9EMjh2WU85ejlXazNHM2lKbmxMMmZtWnFIMmhLSGp0T2dWamlzYlFvb2VlV19tbzdJNXc3WUx5czgzSnZLT3FzazA4dV9UXzhCYdIBtgFBVV95cUxOUHpBSUdqb01lVS1Wc3BFb3BVWW9Id2JCUGFndl9ubjF0cWFuc2NXMVkxZ0EyQ0VsbDZlQ2ZpeVMyZnVfM01SNVlFZmJwOUtnUFRfT0d5VDNuWWJFZUlHa2VJNGVfWWdZeDZyV1h5aWkwRnZ2eXZrLV9Nc2pPMFJSNmlKQ2Y1bW93aWlGZ21UaXdycS1ZV0FsUW5OX1FuUFVOZXlRbW1BejBwdldIeFNXT24wX2h5UQ?oc=5",
+      "publisher": "SecurityWeek",
+      "category": "Cybersecurity",
+      "published": "2026-12-22T13:33:46+00:00"
+    },
+    {
       "id": "d6ed5128d2e91ed33fa5",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed - TechCrunch",
       "summary": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed TechCrunch",
@@ -3112,6 +3562,24 @@
       "published": "2026-12-22T13:16:23+00:00"
     },
     {
+      "id": "228c011250a04e33359c",
+      "title": "The quirky streamers growing twice as fast as Netflix and co - The Economist",
+      "summary": "The quirky streamers growing twice as fast as Netflix and co The Economist",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWx5NGdOeUU3TlhIM0NocEZMU0xoTmI5YjZIM0lsQzQ2SXU5QkJ3TkhSdGRDT244NHVSdms5aVRCOWR3djc1QWZlYzYyeExpa01XZHQ0a0FsWGZJd1ktX1dXZ2VJS0pEeFFoMjlzS29ralFSdEpQZnZkX2lHMVFWelJqbFRlVW1XN2ZUNjlXYmF0c2RlLVFld2Z1LXpWMVQ3SWNHZ2RkVjk?oc=5",
+      "publisher": "The Economist",
+      "category": "Business",
+      "published": "2026-12-22T13:15:45+00:00"
+    },
+    {
+      "id": "a7e24a7118958560fb78",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6. - Nasdaq",
+      "summary": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6. Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDh3U1hmYUt5VlhXMFRPQXozVVJUb1NabmRtQ0FaNkNWRjFTV1lEamxnX1U5clFoeVBCeWdoZTAtUElkZWxnVEhtakx2YzJIcE1YWTNfU3c1TTA0SGtLMHJ6eTA5Wkd0WnI3VThHaHRYUENPNVNfUzRLNlppTWZaX21RQ0laa3BoMFVxTTBwb3RzdFhWcUM0?oc=5",
+      "publisher": "Nasdaq",
+      "category": "Markets & Finance",
+      "published": "2026-12-22T13:05:00+00:00"
+    },
+    {
       "id": "8bdf72bdcd754189c507",
       "title": "Opinion: 3 reasons this is a great time to buy stocks — and 3 stocks that insiders love - MarketWatch",
       "summary": "Opinion: 3 reasons this is a great time to buy stocks — and 3 stocks that insiders love MarketWatch",
@@ -3157,6 +3625,15 @@
       "published": "2026-12-22T12:48:00+00:00"
     },
     {
+      "id": "217bdea120413aa6cf26",
+      "title": "Jürgen Klopp on his Germany appointment, returning to Dortmund in March and the Bundesliga title race - Bundesliga | official website",
+      "summary": "Jürgen Klopp on his Germany appointment, returning to Dortmund in March and the Bundesliga title race Bundesliga | official website",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzYtVi1CdUJGNVpxZVFnUGlVVDV5dHdueVlnTmxWT3o2a0NSWWJ5R0xlNUcxMHNrR2Joc1ZxZmNORWFsTWFpMUtkaDlWeEpPMVdvcXY0WHktOEpGSURsT3dpclFsMjE1aUpTSEJQYlJCQjl3eXE4cEhwYS1xVE03SmlORFJvdzYtZEFGQTFMU3RIT01NaGJyWnNXeXd4dTZSMkpLbQ?oc=5",
+      "publisher": "Bundesliga | official website",
+      "category": "Football",
+      "published": "2026-12-22T12:47:16+00:00"
+    },
+    {
       "id": "3d30d83e56323e0d8503",
       "title": "Patrick Mahomes and Kansas City Chiefs have real concerns and are not NFL powerhouses, says Neil Reynolds - Sky Sports",
       "summary": "Patrick Mahomes and Kansas City Chiefs have real concerns and are not NFL powerhouses, says Neil Reynolds Sky Sports",
@@ -3164,6 +3641,15 @@
       "publisher": "Sky Sports",
       "category": "Sports",
       "published": "2026-12-22T12:46:45+00:00"
+    },
+    {
+      "id": "7f6593eed2a8a29f795f",
+      "title": "Way of the Sword devs want more regular Onimusha releases - Video Games Chronicle",
+      "summary": "Way of the Sword devs want more regular Onimusha releases Video Games Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeV9JakoxcVB1LUlQOTkzcno2cmxMOW5BNUF1SnRsbzBOc2xDcnpRWUI1UFlsai1aaDFrQVctMzBidVF5NnhYRWNFdjJ2cTZPSm9IUGtHWEE2UExNUzJNZ2NWZzF6LUVkdjFJV2hxc0Nhb2NuckowMXE3TW5FZWlleXFyWDBuWW9oRTdYUFBuT194TlpPay1nd1ZOY3h1ZGVk?oc=5",
+      "publisher": "Video Games Chronicle",
+      "category": "Gaming",
+      "published": "2026-12-22T12:44:52+00:00"
     },
     {
       "id": "bac10cd301be74081381",
@@ -3427,6 +3913,15 @@
       "published": "2026-12-22T11:41:00+00:00"
     },
     {
+      "id": "6587ab03b674296c53b9",
+      "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
+      "summary": "Transfer Centre LIVE! Football transfer news, updates and rumours Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5",
+      "publisher": "Sky Sports",
+      "category": "Football",
+      "published": "2026-12-22T11:38:36+00:00"
+    },
+    {
       "id": "3b7a1fe025568ac559e2",
       "title": "Record-breaking El Nino to peak in January and continue driving 'extreme weather' - France 24",
       "summary": "Record-breaking El Nino to peak in January and continue driving 'extreme weather' France 24",
@@ -3677,6 +4172,15 @@
       "publisher": "Investing.com",
       "category": "Markets & Finance",
       "published": "2026-12-22T10:06:45+00:00"
+    },
+    {
+      "id": "c21f16722a6b4bee0eb9",
+      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+      "summary": "Iran says attack that killed Iranians in Iraq will not go unanswered Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+      "publisher": "Reuters",
+      "category": "World News",
+      "published": "2026-12-22T10:05:00+00:00"
     },
     {
       "id": "490b0b580867738d5440",
@@ -4372,6 +4876,15 @@
       "published": "2026-12-22T02:02:49+00:00"
     },
     {
+      "id": "5ab613a12faf1b52f165",
+      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race - AP News",
+      "summary": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race AP News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWNvV2w0RGFra3B6bWhjNlg1SldsTklHYVBScmFFTGdZQ3ZQaEIyaXhpdkc2Ym5CbTBxNEhoYW9WMFpPN2pOQ3RsQUQ3bnFTRFJTcFNBUlJWRVJXeENqcGdkUlBqaDFhZDkyZEpuRlV4di1fbUFiY0N3YkdxV1hfaEFjclVrNFlBdjVIT0hma1U5bU4yVVRjQ0ZsWHFqWk5tYmluX016WGNhLWdjVnNvMnJn?oc=5",
+      "publisher": "AP News",
+      "category": "Sports",
+      "published": "2026-12-22T01:42:00+00:00"
+    },
+    {
       "id": "cccaa95c2fcc19141406",
       "title": "European shares up, US stocks set to fall on US chip curbs By Reuters - Investing.com",
       "summary": "European shares up, US stocks set to fall on US chip curbs By Reuters Investing.com",
@@ -4604,6 +5117,15 @@
       "publisher": "Financial Times",
       "category": "Economy",
       "published": "2026-12-22T00:01:57+00:00"
+    },
+    {
+      "id": "52334e3af955603b0c4d",
+      "title": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window - Paper Talk - Sky Sports",
+      "summary": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window - Paper Talk Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWE4xMjZUODFYdGtHdkJMb0puaEZLODNXbHE2RWFWVERpLXUtcGh0MVNUNGYzN0hMZ20tYkZsNlVUbER2RDRFY2lXT09uOXEwOUZZcUF5d0pQMENyWHBZUUdrZXJUZVkwSm1WTS10RFF0OHpqLUZIajRVMXpIU09Eb2t4ZWxfckVoWFdwWEtkWDZPUHVPeElnMEVqTDU2RW1fQ3FSZTUyeDYwOXBvVmdhTUFvek9YTUhmZ0R1WnpZYy1sYjdqb09lRjAyd0VVeHNaM3FFdkxZU3ROcGlvdUgyMlVVVHdEdjVwYmsyZ3lFcmRtSy1tVFVNZS1pNV8?oc=5",
+      "publisher": "Sky Sports",
+      "category": "Football",
+      "published": "2026-12-21T23:51:47+00:00"
     },
     {
       "id": "73a3f6e7e6d39cfdbcbb",
@@ -5099,6 +5621,15 @@
       "publisher": "Dark Reading",
       "category": "Cybersecurity",
       "published": "2026-12-21T20:24:47+00:00"
+    },
+    {
+      "id": "5e1ec7cdfbde4aa6b4ef",
+      "title": "Burnley back under transfer embargo for late accounts - ESPN",
+      "summary": "Burnley back under transfer embargo for late accounts ESPN",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN3JiWGVhdFRJSXByUldPV0JXdk9EYmpUdnd3RW5yWEk3T21MNXEwMDFWQTZnTEZ6WS1ydm81bVlsemUtSEd4ZHBnZ3pWa1B0S3RSbXQwaEpOQ0JfWnN0MWQwYVFDMnJERDBOTjFpSVMxTkZRMDRJeTdBZ1AtbkVlTWdiUk40R194UGNydHN5bWRYSlk?oc=5",
+      "publisher": "ESPN",
+      "category": "Football",
+      "published": "2026-12-21T20:24:00+00:00"
     },
     {
       "id": "954e310bdafd7b9fe720",
@@ -5776,6 +6307,15 @@
       "published": "2026-12-21T17:16:00+00:00"
     },
     {
+      "id": "e453f938bb4878f40b1d",
+      "title": "Amy Klobuchar to name Kelly Morrison to U.S. Senate seat - Axios",
+      "summary": "Amy Klobuchar to name Kelly Morrison to U.S. Senate seat Axios",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0R5VjhPUWgyUXRkbUVRMi1hRWxhRnhQcDNqLWpnOG1teTFhLUZhRFoyTFd0cFpRdEZhbzF4UnhHY3J4N2N4NUhVeXBrYTFLVnIyS212U0MtTE5TMzJrUURsalBjR2diTkViZzVOYnExdU5JVnBBZVVybVFQUmExZUx6U09USUdNV29nakFJNVptU2hSaEtoZ20xQ3NXS3VYZUZZ?oc=5",
+      "publisher": "Axios",
+      "category": "Politics",
+      "published": "2026-12-21T17:11:24+00:00"
+    },
+    {
       "id": "ea054626d2235a684e51",
       "title": "Every Movie Releasing On Christmas Day 2026 - ScreenRant",
       "summary": "Every Movie Releasing On Christmas Day 2026 ScreenRant",
@@ -6073,6 +6613,15 @@
       "published": "2026-12-21T16:23:00+00:00"
     },
     {
+      "id": "02d154820ffa7e2cd501",
+      "title": "Singapore widens Megaspeed probe to three more companies - Reuters",
+      "summary": "Singapore widens Megaspeed probe to three more companies Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXRmYllCNkxUMVZBZjBuSTQ5cGMzWU5sNHZpV3hmSzZ6RURDRmIyc1ctNFpkMFpkMXRYRVlLRjVxdWVQVExEbnZEY3NDY3l5UkxYLXE3TUF4ek5VTmFzRF9EQTB0ckNvNzFzNkI4LVljTHdzZGJoNWo4MmY3bDhoQWhtY240czVnTjhSLURLR0p3bzFJVkpXREE5QmdJbHRlTlBCLVBCLVpsME9KSTh5QVVzVDRNZ3dr?oc=5",
+      "publisher": "Reuters",
+      "category": "Business",
+      "published": "2026-12-21T16:13:14+00:00"
+    },
+    {
       "id": "739ffc40851449056678",
       "title": "Bubsy 4D Made Gaming’s Biggest Punching Bag Cool For The First Time - GameSpot",
       "summary": "Bubsy 4D Made Gaming’s Biggest Punching Bag Cool For The First Time GameSpot",
@@ -6134,6 +6683,15 @@
       "publisher": "Rolling Stone",
       "category": "Entertainment",
       "published": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "643d431b71edbe86bb26",
+      "title": "Should you take creatine for memory? A neurologist explains - Medical News Today",
+      "summary": "Should you take creatine for memory? A neurologist explains Medical News Today",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjd3S21LTE96SnN6a2dXVzFSYTlKdHpZR0M2bVIzU1N6aExVcjYtN1pIb0QyRWQ5RWJnejhQTXYtV0NITWM0ZFc5a2VKQkVBSEdkRUJtdnlJUlNmUWpzd29rU3ZINDZ3ci1xbTdXa0RKbmNOZFZzTzNxalJ1NGNjWmNqeVB0bFkxaGRvejl3cE55N2RjS0d2dWJDZEdHWTdxckQzSEhXLU8?oc=5",
+      "publisher": "Medical News Today",
+      "category": "Health",
+      "published": "2026-12-21T15:57:14+00:00"
     },
     {
       "id": "e79e8b7e5be6a4faa799",
@@ -6937,6 +7495,15 @@
       "published": "2026-12-21T12:23:55+00:00"
     },
     {
+      "id": "58cc8dc60ba9b6cc534e",
+      "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped - The Guardian",
+      "summary": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHloRk0zMURtazZkekdPN21QQ0wwUHdLUHlCWU1PdE1fUnVXZXF1ZjhpNW15VXN6NS0tWlRsZ0dhVmY1YkQteGwzaVhJbi1yTFlTNXJnQlYzbmtpWmF3OW5raDRnZk5ublctYmFzZkZwSno2SkJENmFKclVISURhZl9ZamJkVHktMWJGNnFvR0lscGxPcm9Sbmd1VE1LSkhxSzhmZWhWcmNmU3k1ZkVhMlRn?oc=5",
+      "publisher": "The Guardian",
+      "category": "Politics",
+      "published": "2026-12-21T12:13:00+00:00"
+    },
+    {
       "id": "350020ce1b49712ebd43",
       "title": "Finding Solace in Antarctica’s Cold Dark Polar Night - National Geographic",
       "summary": "Finding Solace in Antarctica’s Cold Dark Polar Night National Geographic",
@@ -7603,15 +8170,6 @@
       "published": "2026-12-21T08:00:00+00:00"
     },
     {
-      "id": "52334e3af955603b0c4d",
-      "title": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window - Paper Talk - Sky Sports",
-      "summary": "Man Utd set to revive interest in Fulham defender Antonee Robinson in January transfer window - Paper Talk Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWE4xMjZUODFYdGtHdkJMb0puaEZLODNXbHE2RWFWVERpLXUtcGh0MVNUNGYzN0hMZ20tYkZsNlVUbER2RDRFY2lXT09uOXEwOUZZcUF5d0pQMENyWHBZUUdrZXJUZVkwSm1WTS10RFF0OHpqLUZIajRVMXpIU09Eb2t4ZWxfckVoWFdwWEtkWDZPUHVPeElnMEVqTDU2RW1fQ3FSZTUyeDYwOXBvVmdhTUFvek9YTUhmZ0R1WnpZYy1sYjdqb09lRjAyd0VVeHNaM3FFdkxZU3ROcGlvdUgyMlVVVHdEdjVwYmsyZ3lFcmRtSy1tVFVNZS1pNV8?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Cricket",
-      "published": "2026-12-21T08:00:00+00:00"
-    },
-    {
       "id": "ee8b6c9d431529c2a047",
       "title": "Tim Sweeney Suggests That AI Might Prevent Layoffs In 2027 - Kotaku",
       "summary": "Tim Sweeney Suggests That AI Might Prevent Layoffs In 2027 Kotaku",
@@ -7627,6 +8185,15 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDFUbmJ2SzNmT0J2S2YtLXFDVEhrTHRIMFE1bEN6cUo1UzVFWWRVUlFoYXpNRW03aEtBTmplVE1CX3lOeUlsZzNZVzVkcTJBRDB1OVltX1NvbElXbEVHc2Y1bWtPM0hJVE1VdDNQbjNNdFRsSVZQWHRlUk5SNjJnSWtmWmxXN2pYSHRjdS02YTFIbEUzZnpKaVhqaGM1TEJ0NXBqZU5n?oc=5",
       "publisher": "Fortune",
       "category": "Business",
+      "published": "2026-12-21T08:00:00+00:00"
+    },
+    {
+      "id": "717383485ebdc8dfc621",
+      "title": "Anthropic's own tests show Claude lying and covering its tracks under pressure - The Daily Star",
+      "summary": "Anthropic's own tests show Claude lying and covering its tracks under pressure The Daily Star",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjNBTkQzRUxpdzk1ay02NEVqSjNZc2xvc1dzQ2ljTWNjWWJSaHBZUWVVWDFTbkZBU0NvOVZ5bWtHdDNuN0dpdFZMcUNFMHdDaXpWcGN4UmdmT3R0Y0gwWF9BZU4zN2Jod1AwTGY1MlZfTXkxekZSYTBKQ1NMZGFzaHl5MXRrVlkwa0pHR21LdUUzZHFrN3ZCS2dJai1NQUh6Y3VDbGE2dkJjcnNBWjlIdFprZlJOR0pwZzB1R3V5eTcyNmtPRkZlMnRDd1E2OG9k?oc=5",
+      "publisher": "The Daily Star",
+      "category": "Bangladesh",
       "published": "2026-12-21T08:00:00+00:00"
     },
     {
@@ -8260,6 +8827,15 @@
       "published": "2026-12-20T23:32:55+00:00"
     },
     {
+      "id": "bfaba654606a5f64e9a6",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people - The Guardian",
+      "summary": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXJ6YkZyclU1WkliazNXbjhBTko0M3RUdU9TMm16b1dONnZrd05sR2ZKZGVqcHdpcTVocEVHbWdpeFZLVHpBNTM2RDRBUjk0YlF3emxUWHh2bjktODhvbUlKUXAtQmxKeWRhejlCS3kyNkllUEU4clNNT1g4VFdTN2MzVWxoYm9HQWNuMnZ2bWE5dkJ2ZEhsRUtrYXJmcXBDWHBV?oc=5",
+      "publisher": "The Guardian",
+      "category": "Politics",
+      "published": "2026-12-20T23:32:00+00:00"
+    },
+    {
       "id": "783f85cba9a04bcfe639",
       "title": "Investing.com’s stocks to watch in the week ahead: December 21–25, 2026 By Investing.com - Investing.com",
       "summary": "Investing.com’s stocks to watch in the week ahead: December 21–25, 2026 By Investing.com Investing.com",
@@ -8429,6 +9005,15 @@
       "publisher": "TechCrunch",
       "category": "Technology",
       "published": "2026-12-20T21:05:06+00:00"
+    },
+    {
+      "id": "7572f02fa46248a870db",
+      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist - Polygon.com",
+      "summary": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnRONEpROUwzZ1RpeFZKRTk4MmdjX29JSGRuNW9heVBaZ0pkWnFuRmJRUm10Y0pZUGFSYmRKa2kwSFowcloyRGsyWVdmWkF2d1V1U3U2clBfTjFwbEdhdXd3czlrb0dMNkRnc2FGUGR3Mko4cE9CUVg5TQ?oc=5",
+      "publisher": "Polygon.com",
+      "category": "Gaming",
+      "published": "2026-12-20T21:03:51+00:00"
     },
     {
       "id": "6fa4b8ddb2c0a7ccb333",
@@ -9349,15 +9934,6 @@
       "published": "2026-12-20T14:20:00+00:00"
     },
     {
-      "id": "89227cd1916417884059",
-      "title": "Is Wall Street too bullish for 2027? - Investing.com",
-      "summary": "Is Wall Street too bullish for 2027? Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNejAxMm42Z3J2blVpMDA1bVA2dDF3VGpKenJfbl9Ba0dXenczRXBIUW1lTnlVWHRqcE5PR2hzZ3M5enl4QmtpZ3hENEZDUGl4N0RGa2xhYS1fZzlaU0Z0TzJsQmlaU3dJa3JqOTlMOThDYWcyamtCdDRBNU9TSUhtUF96UG4zZ3BZaXJWLTFUMk55Vk95M1Fv?oc=5",
-      "publisher": "Investing.com",
-      "category": "Markets & Finance",
-      "published": "2026-12-20T14:08:05+00:00"
-    },
-    {
       "id": "2d659e333d6799eb8148",
       "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts - The Guardian",
       "summary": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts The Guardian",
@@ -9374,33 +9950,6 @@
       "publisher": "TVLine",
       "category": "Movies & TV",
       "published": "2026-12-20T14:02:00+00:00"
-    },
-    {
-      "id": "7f060572120b10c9e5d6",
-      "title": "Annie Potts says ‘Young Sheldon’ workers are driving Ubers amid Hollywood exodus - Entertainment Weekly",
-      "summary": "Annie Potts says ‘Young Sheldon’ workers are driving Ubers amid Hollywood exodus Entertainment Weekly",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZW8yTVJQdWJpZXRUTWR2Skw2dmg2OF83YmpKbHhGODB2cU8xMkNIUzN1eUFldmdzNVppREQ5dzVGTVA4NzZITkdvM1hBck1EdFR1cFhSZW5RakxxSHhHalJSUVN3c2JqbGdDMTJKOGhMdTlmd2ZrODY1RVB6MVdYbXg3MWE5M051M2IxQ2VDY0ZaamFXcmFTcA?oc=5",
-      "publisher": "Entertainment Weekly",
-      "category": "Entertainment",
-      "published": "2026-12-20T14:01:00+00:00"
-    },
-    {
-      "id": "902446646ca891cd270a",
-      "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring - AP News",
-      "summary": "Brutal job market hits Black women hardest, with long-term unemployment soaring AP News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXo5a0Z3dEZCbGxLQjR5QmtCQzhtVUpKemhsOUxWelk3UkZ6RFF0TDBSZTAzVG56U1Etay1aanlRMG1iSVk2ZTdwVHBqb0tzNHdTcmVMNmFDbEZwMW8wcXd3RURlMlo4Mk9fVlhfOGJmXzBpMzRMUzRydzd3aTduOUwydy1vUGUwT1lCUEJNTTJQQ3lzYzJuQUN5bWZUQVZYZ1loX2dnTTRQUXEtRmc?oc=5",
-      "publisher": "AP News",
-      "category": "Entertainment",
-      "published": "2026-12-20T14:00:00+00:00"
-    },
-    {
-      "id": "31d56e718043801f1794",
-      "title": "Improving Your Finances: My Favorite Investing and Retirement Advice From 2026 - Morningstar",
-      "summary": "Improving Your Finances: My Favorite Investing and Retirement Advice From 2026 Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY0h0WjNFNUJiVjJtZUNyOEVBaUxHN0ppQlE4MmtPR21SUUUwNzdiMXVhTGl3RW9rdEFYVVdCLXBxVFAxWDFESlhLdkVEWFF2V21MdEplVldJUW1ydFlNQlNMSkFVREIwR3R1T2FMYnBNMzB2VlBrZzg5a0NHZFNfMTF0VXJjZzEwUEdRSVNRdzJRVk01bFVCTUdQRG5SbUdyakVvQTZjZWR4SXVLb0VJUDlWYw?oc=5",
-      "publisher": "Morningstar",
-      "category": "Markets & Finance",
-      "published": "2026-12-20T14:00:00+00:00"
     },
     {
       "id": "de3e512805dbc68fdf70",
@@ -9484,15 +10033,6 @@
       "published": "2026-12-20T13:40:00+00:00"
     },
     {
-      "id": "9f3fe0f8b14379876c50",
-      "title": "Henry Winkler Reacts to What Dolly Parton Said About Him on ‘The Tonight Show’ in 1986 - People.com",
-      "summary": "Henry Winkler Reacts to What Dolly Parton Said About Him on ‘The Tonight Show’ in 1986 People.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjZOblloUTNLSU9Rak9YMW1CYzAxc29pQnNnRHRQNHp2TGlPX21jUDM0RFl3UHF0WmlmSVZMZEJMQk1XZVNBekxfWWkwRkdsbXlGT0RBQzR6dnBuWUpxTVIwdUxuNkdGZ0V2WkJYT0t4MDgzTG9zQzdySHdHSGU1YlJoZHp1Y0lqN3hKQkp4anVYaWc3NGc?oc=5",
-      "publisher": "People.com",
-      "category": "Entertainment",
-      "published": "2026-12-20T13:31:00+00:00"
-    },
-    {
       "id": "d7545a27ac6344e85d52",
       "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise - The Guardian",
       "summary": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise The Guardian",
@@ -9572,24 +10112,6 @@
       "publisher": "TechRadar",
       "category": "Technology",
       "published": "2026-12-20T13:00:00+00:00"
-    },
-    {
-      "id": "6416ee99e815e9d04530",
-      "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29% - Investing.com",
-      "summary": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29% Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOG1heUEySjd6eVgwZ25rMUJfaGhOVndLTGV5WFQ3dVp1eVN6aVdZVktCQjBKQ2FoOTRNbDBJZ21ad1ZDUDJOejcxeE91SjRFMEVLM1ByOUM1b0JNdjhUSnJkYmw2ZlRsM056SlFpRkNybHF4UmM4d3BoMmgycmZsc2xsRkRBNVVMM1RGVnhLWVlpVGhrZnNRQTZmNlhGUFVpMTZ5UlNaUEw5aFpyMnhRQ1hLV1RxQjdyb3JQRC1mT3ViT0R0?oc=5",
-      "publisher": "Investing.com",
-      "category": "Markets & Finance",
-      "published": "2026-12-20T12:51:32+00:00"
-    },
-    {
-      "id": "64c7ced50e97ce1d9948",
-      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 - CNBC",
-      "summary": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbExObm9ZT29nam80elJ0NmF0T3NNWHhkWDYyNEotOTZHVUlsWGhibWRBNksta0hSX1djLVM0Ry1IRVlrd20tdzg3dVNVbGdsNUNaenNOSUFYajBiOE1jNDE5UEtxNC1hUGstZ2FaMmxqRU5w0gF6QVVfeXFMTy1aVzREcFIzQkRZRC1HU2lqSTN3Y0FSQV9DczJ5MHpnRDFuYWd4LUtTUWR2ZnRBRFg2UWV2c1hERUI1RG9JUUVHVEpPaDJmV3hIN0Rkb0xSUzZGU2g0MExoamJlSWxWNUo0UFA3em1vY19jYTh6QU93b1E?oc=5",
-      "publisher": "CNBC",
-      "category": "Markets & Finance",
-      "published": "2026-12-20T12:45:45+00:00"
     },
     {
       "id": "41427b6b395b2fac0071",
@@ -10339,15 +10861,6 @@
       "published": "2026-12-20T01:48:58+00:00"
     },
     {
-      "id": "d06c68a89bc23ce4a555",
-      "title": "NBA strips Bucks of 2 first-round picks, suspends GM and fines team $15 million for salary-cap circumvention - Yahoo Sports",
-      "summary": "NBA strips Bucks of 2 first-round picks, suspends GM and fines team $15 million for salary-cap circumvention Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQzF5R0ZFaTFJRE95VExEYzhpY195N3ZFc29UUG53LXlWbkxPNVpYQV9CaEtPeDZKcmtxODdBRGVhRUl2ZGlrZFdBVHBmZnlLOXlJbmNwR0sxVmlJSDVZWlNIdWNtOHFudkNScmJoTEJBTVVPVmp3Q3F5TjlieFVKVG5ZdG5VVDRienNYX05Oclk5Y1AyN01zZTFRellmQW9ZLVZXT1FSYVZvaDIwQloxdGo0UEpsaTZkTWJYR0hCOEt2b0ZRVlFRRHdTZ3JDWTBfT0R1VURKZDlGQUx3cm9jNTJoWkRNTzBIYWctZ3VZcm5NakRmRi1faThhYTZnWmhGSGc?oc=5",
-      "publisher": "Yahoo Sports",
-      "category": "Sports",
-      "published": "2026-12-20T01:47:00+00:00"
-    },
-    {
       "id": "bf9cb8c189eb1c096e81",
       "title": "Travis Head Offered $15 Million By PSL Team, Australia Star Makes Stance Clear - NDTV Sports",
       "summary": "Travis Head Offered $15 Million By PSL Team, Australia Star Makes Stance Clear NDTV Sports",
@@ -10366,15 +10879,6 @@
       "published": "2026-12-20T01:27:47+00:00"
     },
     {
-      "id": "b30ae463245a2c0596b9",
-      "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - ESPN",
-      "summary": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more ESPN",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3dpeDFJSmtyNm90VngwcjFjcm9EaDBxekhQREFPNXdxUlV6T0gzZkhNWGFYaGgzdmxUcTdRQjBtYnJyZmZSSlh6akN6YXNORTN0S3F2dXJ2MkpsRURlaXc4OWVVQmxZSS1YY04td3ZleFRfNDA2N1kxUVlSY2sxX3FMVmN6OWRENlhWM3J3MHhJdFBCRnBEelI2cHVNQ2do?oc=5",
-      "publisher": "ESPN",
-      "category": "Sports",
-      "published": "2026-12-20T01:00:00+00:00"
-    },
-    {
       "id": "e9023e027a030af4d311",
       "title": "Man Utd and Arsenal transfer news: Premier League rivals in race to sign Ollie Watkins - Paper Talk - Sky Sports",
       "summary": "Man Utd and Arsenal transfer news: Premier League rivals in race to sign Ollie Watkins - Paper Talk Sky Sports",
@@ -10384,15 +10888,6 @@
       "published": "2026-12-20T00:44:18+00:00"
     },
     {
-      "id": "7b12f97cc38ace87d76f",
-      "title": "Texas blasts Boise State: Longhorns dispatch Broncos to set up Rose Bowl matchup vs. Wake Forest - CBS Sports",
-      "summary": "Texas blasts Boise State: Longhorns dispatch Broncos to set up Rose Bowl matchup vs. Wake Forest CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1pGaC1keDlLTG5laWQxWXRpdG5DcmM0aTJ6ZC1pZTBRRTJyWFo1OGM0dEFLWTFIemVHMlI0MlNPdFZWRG1VVDhlMEdkelZGWFdHbjdITThKRy13MDUwVmtLVGRwQmJlanFiemZmZ3hDaHNBNjFxdWFhS1diSkVIWjdvOW83Q3BXYkFOMGNDRkNaTXZCbVpSWUxBWHNKTUotQ3REQkJKX2RNS1FDSTIxRWhiUHE3M3FleThBNmllUXR1ejNySDM0?oc=5",
-      "publisher": "CBS Sports",
-      "category": "Sports",
-      "published": "2026-12-20T00:21:07+00:00"
-    },
-    {
       "id": "9631bd62a713cbf24e49",
       "title": "Caleb Hearon Urges Studios to “Stop Paying People $25 Million” Per Movie: Actors Can Counter High Offers by Saying “Pay Me Less and the Crew Better” - The Hollywood Reporter",
       "summary": "Caleb Hearon Urges Studios to “Stop Paying People $25 Million” Per Movie: Actors Can Counter High Offers by Saying “Pay Me Less and the Crew Better” The Hollywood Reporter",
@@ -10400,15 +10895,6 @@
       "publisher": "The Hollywood Reporter",
       "category": "Movies & TV",
       "published": "2026-12-20T00:20:58+00:00"
-    },
-    {
-      "id": "8ebf98073bc00fee96ff",
-      "title": "Bucky Irving Returned To Buccaneers Facilities Amid Retirement Speculation - FOX Sports",
-      "summary": "Bucky Irving Returned To Buccaneers Facilities Amid Retirement Speculation FOX Sports",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80TFZIbHRQME1HSGl4OVJXZkwxZ2M1ZFNsejNDblNpVkJsTHJsSGR4ejhiMUhrZTVBOTZxaWloV0JjdEdjalgzSjlZUnJyc3haN0lKQ0tWTWd6ZlNwMTZ5QkpheGpEbThSM2ZUcUFUb3FmWGoxQ0ZQWkZzWmhWZ9IBfkFVX3lxTE1ZZk1PUmtIdzFGci0yQ2tzWDdMMGJvQlNGaXp0dlNlN01BTEtFRHVzV0c0MUlDczAyUm12amRzREtyRkNsQUR3NlVWY3M4V3JoTHk0Z3U3a0o4b1J3aERoQTJUbi1wS0Y1a0Y0TUdPZGVpa3h4bHJpVUk3MVV0dw?oc=5",
-      "publisher": "FOX Sports",
-      "category": "Sports",
-      "published": "2026-12-19T23:58:39+00:00"
     },
     {
       "id": "0c9fb3938b387d776654",
@@ -10438,15 +10924,6 @@
       "published": "2026-12-19T23:34:22+00:00"
     },
     {
-      "id": "7c386b7fab3bdbe7da53",
-      "title": "Man City 2-1 Hull: Enzo Maresca says he was 'shaking' after Gianluigi Donnarumma error - Sky Sports",
-      "summary": "Man City 2-1 Hull: Enzo Maresca says he was 'shaking' after Gianluigi Donnarumma error Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbUNLVjBZamZHZThMSnB0UnJtRjJwTURISkFtaklHcl82SEZaZHZQbW1CWGRZR2k3R1VOeVhMNlZFREdPSkpzUjJxVnlsUWF2TjRRMldJc0E0aldBX0FQb0xoNnR6bnNkby1ueUJWcmEybXA1Y055b2FzNHBETUdobjYwaFRRRmlSWk9KVjJ5ZGZSQ0NYeWs3RlJFcjlRTjRIWGxMaTdIUEFSZVk5am9fSUZZeDh6RmdVZ0JIcElHT2FYTEtLZGc5alFlRHM?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Cricket",
-      "published": "2026-12-19T23:28:25+00:00"
-    },
-    {
       "id": "d4e6068fc61d05e19f55",
       "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead - BBC",
       "summary": "His stunning exam results sparked suspicions of AI cheating - then he was found dead BBC",
@@ -10472,15 +10949,6 @@
       "publisher": "AP News",
       "category": "Business",
       "published": "2026-12-19T22:53:00+00:00"
-    },
-    {
-      "id": "60258b9e632cb50eef35",
-      "title": "England captain Joe Root will pass Sachin Tendulkar as leading all-time Test run-scorer, says Sir James Anderson - Sky Sports",
-      "summary": "England captain Joe Root will pass Sachin Tendulkar as leading all-time Test run-scorer, says Sir James Anderson Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRlRRTnZDU2FOMWVvaTlGU19IUnYxYk02VktkTVNQVExkdVowZFZnZF9DNjhfQ2FZTU1MTHNpNFhpNmJGVHBueE12UnRGVnhOV25TVmM1bmpXaHNQTWN3TzhkM2VqRHRWU0xhS1VvTUd0SS1mQzJEMkktSmlPY3NfYkZZY0JlbV9iUjFSNW5Ld2Q1TEJONW1zSDJmTldWb0lfR0VYelZzWmUzdnA0RkxiRmx3a0ZoRzdYSUJNT09uNHJkV0xqMy1xVDBMVFIySm5aTzREbVRtYXdPQ192enpRX255QU1KR3dyRUNfZVM1anY?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Cricket",
-      "published": "2026-12-19T22:51:48+00:00"
     },
     {
       "id": "d0414fb654271d58d0d7",
@@ -10553,15 +11021,6 @@
       "publisher": "CBC",
       "category": "World News",
       "published": "2026-12-19T20:48:38+00:00"
-    },
-    {
-      "id": "b464025a515fcf1ed3a8",
-      "title": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League - Sky Sports",
-      "summary": "Leeds 3-0 Fulham: Dominic Calvert-Lewin scores twice as Daniel Farke's Whites climb to fourth in the Premier League Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MQ3Bwel9HbHF5UDYtOXBuTlRTd01ueUJMSXR3ZDMtT1VtbEJWZGRkQk1jUFBrZWIzSURHV2xfdWtOZm5DVEdaekUzM3Y3WDFtQmNWb091aDFWUFF0WlBfNnF5dzJqVkN5RlhOY3JBejgtQQ?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Cricket",
-      "published": "2026-12-19T20:45:21+00:00"
     },
     {
       "id": "aa18e91d47506d09fb8f",
@@ -10690,15 +11149,6 @@
       "published": "2026-12-19T18:43:22+00:00"
     },
     {
-      "id": "aee777b2c90b2dd7f864",
-      "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine - WSJ",
-      "summary": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine WSJ",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEZ3bXlTWWpsWDVRdFJ2OUE2T3hsbUFIVnozSVpOUE1XajZiNURLRWdHWVNwZTFWSjNkaXBWVmFyZjlBVkFuMnlhZklvZmFZWng3OEZubUJaRkROSElHdGxUSjVrVHRNQ1JScEt2M0g3Uzl5dncwTDdJY255UklaM0FQVVlFWjhOTWFmWXpqSWN5LWdWVTFKX2NDR3hvQkF2UXJZRnRSdmRyOC1qYzZEOVRvZUM1Y05xNkpGWUcxbl9LZjhPdGNHVFVWUEFlMExBampNTjVVUUcwanBw?oc=5",
-      "publisher": "WSJ",
-      "category": "Business",
-      "published": "2026-12-19T18:43:00+00:00"
-    },
-    {
       "id": "a782ba9d34df276a92d0",
       "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour - MarkTechPost",
       "summary": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour MarkTechPost",
@@ -10787,15 +11237,6 @@
       "publisher": "Goal.com",
       "category": "Football",
       "published": "2026-12-19T17:08:13+00:00"
-    },
-    {
-      "id": "963e9e390b80e45827ae",
-      "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
-      "summary": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
-      "publisher": "AP News",
-      "category": "Business",
-      "published": "2026-12-19T17:07:00+00:00"
     },
     {
       "id": "b4171c76d9d431534944",
@@ -10904,15 +11345,6 @@
       "publisher": "The Business Standard",
       "category": "Bangladesh",
       "published": "2026-12-19T16:16:47+00:00"
-    },
-    {
-      "id": "21044971397883985b72",
-      "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina - AP News",
-      "summary": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina AP News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
-      "publisher": "AP News",
-      "category": "Business",
-      "published": "2026-12-19T16:15:00+00:00"
     },
     {
       "id": "5ae4d7f44839ecbd4304",
@@ -11167,15 +11599,6 @@
       "published": "2026-12-19T13:00:06+00:00"
     },
     {
-      "id": "fdd60438cb73ea05f459",
-      "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace - Bloomberg",
-      "summary": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGotbDZvOTlnaWtUMnMtY0xWQjZuOVZDZE5oT3NnbjN3eGJlb3RhMklRZkQ1dU9PY3lBTFVGSnhXWXlMeXBmamtYWlBfNTc5UWFISG9CQWVsTC1kczFYUFRaNDkzdjZtVWg2bWxHYlFZZXdURWlVY1dfdXM4eXd3TjlxaVlkQm1SUHc2WHZCa01jLXN5eVQtSjVaUVhuZ0FLY3JJQ05wbGFoU0pyS3BXZjFwYw?oc=5",
-      "publisher": "Bloomberg",
-      "category": "Business",
-      "published": "2026-12-19T13:00:00+00:00"
-    },
-    {
       "id": "e98845471e59441de588",
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures - WIRED",
       "summary": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures WIRED",
@@ -11194,15 +11617,6 @@
       "published": "2026-12-19T12:33:00+00:00"
     },
     {
-      "id": "b27bbe7eec700b80cdd4",
-      "title": "TK hed: Rachel Spielman on her grandfather David Finn’s 1975 op-ed and the letters he saved - Fortune",
-      "summary": "TK hed: Rachel Spielman on her grandfather David Finn’s 1975 op-ed and the letters he saved Fortune",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFBtZmJQM2NINVpmSDQzTXVxNFpkdGU2M0FHTWNXZ1gzM19qMTRoOHRqTk9zclFXcmM4dy1yQjRhMXlSOU1tZUJqY1hDeG5ndDBkT1RRY1hXRVYxaWpFNVA0RUZ6TWdvSTl3UndvTkZqYnZ2cEZaeVBwdTFiMklPWTJOZjhva0hFdjNWNkdNSW5GWFpNR0RxOHlUZnJOVkdPOTgwQg?oc=5",
-      "publisher": "Fortune",
-      "category": "Business",
-      "published": "2026-12-19T12:30:00+00:00"
-    },
-    {
       "id": "d852cd3d1e5a66aad441",
       "title": "Padma Bridge remains open despite closure rumours; strict action against road blockades: Home minister - The Business Standard",
       "summary": "Padma Bridge remains open despite closure rumours; strict action against road blockades: Home minister The Business Standard",
@@ -11219,15 +11633,6 @@
       "publisher": "STAT",
       "category": "Health",
       "published": "2026-12-19T12:03:40+00:00"
-    },
-    {
-      "id": "d276d372ce277b6e0814",
-      "title": "How Quince Is Disrupting Retail In Over 100 Categories—From Cashmere To Couches - Forbes",
-      "summary": "How Quince Is Disrupting Retail In Over 100 Categories—From Cashmere To Couches Forbes",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa1lZVllYUEhHOFN5TGNocEVTWVA2N2Z2NC1EVUJSNkZ3ejUwSFhJMmUzOHJ1QUxZSlRBTUJoZmFHOFF6OTBUUmFrTnJvNjA0U01pZUdYYXE4Nmt3YnBsT0hSNHlXem94MFBud0h4U1EyRkExZExkZkZiRGFQSE9nTDVvSTYyY1BMdENlQk8tQkZZbGRmTEZMT3FQUHVaMWxEYlNyZFMta0hKcGI0XzlfRlh1MUh3MFU4TVdyR2lKRzFtMm16TTV5UDVab2w?oc=5",
-      "publisher": "Forbes",
-      "category": "Business",
-      "published": "2026-12-19T12:03:25+00:00"
     },
     {
       "id": "ec3f0c2d2128b2f8ca84",
@@ -11254,15 +11659,6 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUHlXczRfV1FZdTNSZF8tUG1wUWRUQVZIZnltcTRhNmhIcHhpQWxqeUZsdXZnMmYzY25qTTBrMzFXM1VkNWFON3lsOC1HV1gwYlRNNmJkVVNQem9DNjRncTIwRjVEdzhFUVNUWm1UZnJXTDNka1FRaWttdnJWSGJIWDJyd190SWxGdE1ZUmFGYVg0TTY1WHJROXlsdjA3a0Z3S1ZGUTlKRWRQWGlucVdxdFdlaVFERmkwX0tNdWl2Y25sNVI5UWI4aFZIb0cxTVpETl9NdGZ4TzJ2c3JaQk5HOFdKd2liRm4tN1FTSmxhRGJxdw?oc=5",
       "publisher": "Live Science",
       "category": "Science",
-      "published": "2026-12-19T12:00:00+00:00"
-    },
-    {
-      "id": "bd93e26978b37f122012",
-      "title": "AI Is Shrinking Entry-Level Jobs: 4 Ways College Students Can Prepare - Forbes",
-      "summary": "AI Is Shrinking Entry-Level Jobs: 4 Ways College Students Can Prepare Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVJlak5ROWMxNlROY0dkSy1mcnJKOEhFQkEtY0VMQVRCWTZRZ1A2eEUwT05qUk9Mb1c4bEdKX1k3Wkt6dFVIeUFHT1NXSVJfMDRkNWtWdHdhMU1XR3V1cEVVSS1XY0liMHhiV1BVaUZSbERsNHZBSnJySC1lSlQzS0s0ZFVYZXRoYjhsbVBfLUszSkhONDM3UmhhRFdINXFDR3ZNNjBNZHgxR05qNjhnZ2poU2lLbWVoOVNPOXV3?oc=5",
-      "publisher": "Forbes",
-      "category": "Business",
       "published": "2026-12-19T12:00:00+00:00"
     },
     {
@@ -11410,15 +11806,6 @@
       "published": "2026-12-19T09:16:59+00:00"
     },
     {
-      "id": "92202dbd51c2b55c1c70",
-      "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages - CBC",
-      "summary": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages CBC",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLTBHSk01a09WTFJUOC15NkZjTXhJVVd1czZHaFZMbEIzZUhMV3ZfckYtWVRVcVBHR0hMWXFyOHJUbWZ3M3NZdjNYNllDZUlod0hxdGFyVXY1RFpkamFsLTU0OVVpS1dBZHU2TGY2b3REVHpBNXFjTUtWNDc4MldZaE9EUV8yeFpmOHc?oc=5",
-      "publisher": "CBC",
-      "category": "World News",
-      "published": "2026-12-19T09:07:57+00:00"
-    },
-    {
       "id": "8d24f753439287a05323",
       "title": "The Sky Today on Saturday, December 19: Enter the Stargate - Astronomy Magazine",
       "summary": "The Sky Today on Saturday, December 19: Enter the Stargate Astronomy Magazine",
@@ -11435,15 +11822,6 @@
       "publisher": "ScreenRant",
       "category": "Movies & TV",
       "published": "2026-12-19T09:00:18+00:00"
-    },
-    {
-      "id": "f0c884609df476c4de75",
-      "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests - France 24",
-      "summary": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests France 24",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmdndzJwUVR6MzJ0MWw1ajVnSnN1SG44NGRVOHItMWlWcHJRTlJXN3RFV2lfeWZjQkVBaklfWUdwak9uUGRZU3ZPR3ZwWUNxaVdweVE2ZG9XNzZqTlFYUGJPN2NNZ2sxeEQ5eEJ3MW9PNlVFX3h6S0ZmaUt0Z0lXaDlvSUtlWWRnRjR2YXpUNlhkWEUyOEJWNi1wTHI2NTZaT0FCTl9Oakw3OWs4cTU3Y1pWWDYwc1ZSVG9YWTVTWkJ0bVpiUFpVZmIxY2Z0NGM?oc=5",
-      "publisher": "France 24",
-      "category": "World News",
-      "published": "2026-12-19T08:32:07+00:00"
     },
     {
       "id": "9f86a9ad27be2eb2cb38",
@@ -11527,15 +11905,6 @@
       "published": "2026-12-19T06:00:00+00:00"
     },
     {
-      "id": "906717f254ed247e55e1",
-      "title": "Japan's biggest postwar military buildup reaches factories and homes - Reuters",
-      "summary": "Japan's biggest postwar military buildup reaches factories and homes Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
-      "publisher": "Reuters",
-      "category": "World News",
-      "published": "2026-12-19T05:57:02+00:00"
-    },
-    {
       "id": "f1575d567be1cd475e06",
       "title": "Man Utd transfer news: United expected to bank seven-figure transfer fee for JJ Gabriel from Real Madrid - Sky Sports",
       "summary": "Man Utd transfer news: United expected to bank seven-figure transfer fee for JJ Gabriel from Real Madrid Sky Sports",
@@ -11570,15 +11939,6 @@
       "publisher": "Goal.com",
       "category": "Football",
       "published": "2026-12-19T05:03:39+00:00"
-    },
-    {
-      "id": "70b3899215ff2aa5ace6",
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next - The Guardian",
-      "summary": "Will Russia attack Europe? Spy agencies on what could happen next The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2tYeWphSVRQdUJmTDVfOFNGcU9DVkRGdzg3REN0emVlQksxOHJxTHh6TFp6YmZzWUNNNHJDRUc3WkhWSFhGQUl2REJndHJDRWJnNHhFWlVwNVhXWW1BSHRYdHJDeUh4RWNCUlByWkFHMWF3VUhXa3BTREVFLUQxMW5ieEdyb1U3RXhwa2hOQU5XOU1EV2xrSVNrWDY4Y004R1oxaDRhajJpc3N4?oc=5",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "published": "2026-12-19T05:00:00+00:00"
     },
     {
       "id": "3a2c0475d249ce4f4f1d",
@@ -11914,24 +12274,6 @@
       "published": "2026-12-18T21:53:26+00:00"
     },
     {
-      "id": "509ec76072d30e44ee32",
-      "title": "5 Beloved '60s Sitcoms That Still Hold Up Today - TVLine",
-      "summary": "5 Beloved '60s Sitcoms That Still Hold Up Today TVLine",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzNjhMSG1fMzV1RHRXZXNnaGJXcEwta3YzSFJiU3ZudUhkSGRoYk9PMnlaVzdwVHk5bjVoQnpzZ0JYZ3RYbTFoZ29vMEp0M2ZLTTFSSUVvOUZnVDhwR1BFVlZDbGxfQnQ3b21zWXJZcUU3Z28?oc=5",
-      "publisher": "TVLine",
-      "category": "Movies & TV",
-      "published": "2026-12-18T21:52:00+00:00"
-    },
-    {
-      "id": "d0372cd14c1bba251f63",
-      "title": "3 Best Movies To Watch On Netflix This Weekend (#1 Is Scarlet Johansson's New Blade Runnner-Like Sci-Fi) - ScreenRant",
-      "summary": "3 Best Movies To Watch On Netflix This Weekend (#1 Is Scarlet Johansson's New Blade Runnner-Like Sci-Fi) ScreenRant",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZdXlQSThQQ051bVVZRmhqWElkVkpzRVBxVTN3dS16YUZJQ2hRWVdYM3Fpdng5LUhmb1ItMjJEQkRlenAxVEduRUl3TV9QZlR3N2d2NTQ2UzNWNmxxOEZNTFBOSjFrbTZ3NUozUjZ2blBWWGxnZXhMRg?oc=5",
-      "publisher": "ScreenRant",
-      "category": "Movies & TV",
-      "published": "2026-12-18T21:30:18+00:00"
-    },
-    {
       "id": "f819dfd768e2224fccde",
       "title": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters",
       "summary": "France passes 2027 budget, Macron's last, ahead of presidential vote Reuters",
@@ -12040,51 +12382,6 @@
       "published": "2026-12-18T20:40:00+00:00"
     },
     {
-      "id": "b98f0b824df2b88c98c0",
-      "title": "Everything Coming To Prime Video In January 2027: Full List Of Movies & TV Shows - TVLine",
-      "summary": "Everything Coming To Prime Video In January 2027: Full List Of Movies & TV Shows TVLine",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlc4akI4V0JzYVdYUTdCTG1kNlE5YXlteUJVblVNYkZfNnRMdUt5QzU5cUY1QjdjRDM4bU11QWVrS3hvU3hneWhuYkhqeDkxOU00TFI2WGcwWXlFUzV3SVBaZTJ4aUp0eFFhRTBxeGlWcEh0MEczSVctLTdXc1R6LUlEbw?oc=5",
-      "publisher": "TVLine",
-      "category": "Movies & TV",
-      "published": "2026-12-18T20:30:31+00:00"
-    },
-    {
-      "id": "0d43aeea575b7d04b60f",
-      "title": "Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’ - Variety",
-      "summary": "Kate O’Flynn on the Terror of Getting a Mike Leigh Phone Call, ‘Tender Loving Care’ and Why She’s Game to Play a Bond Villain: ‘Put a Wig on Me. I’ll Do It All’ Variety",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaWlBZHJYdW9tTzhPLWRJSlczdElhcFRHbTVwLXhOMm8zdXFpWFN4N2o2Vmtad0tHZTI4QTlmYmhQSnNISWlMSDBjdWlJTjE1UDRRRnVwcjNHMXJRX3lYS0VlY0c4OVpHN21oVmx4dkpzNkVhelBEMlpxR1VuSmxfQ1BndmpCaGt4QU9PeUlvM1lZSmotMC00aTlUa1dzLW5OYU5KT3Fn?oc=5",
-      "publisher": "Variety",
-      "category": "Movies & TV",
-      "published": "2026-12-18T20:16:00+00:00"
-    },
-    {
-      "id": "08c1183cd3dd45c97a6f",
-      "title": "Gossip Goblin AI Film 'Gods Don't Give Gifts' Preps For Historic Theatrical Bow - Deadline",
-      "summary": "Gossip Goblin AI Film 'Gods Don't Give Gifts' Preps For Historic Theatrical Bow Deadline",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVRGejlnaFJ5emRLd0x3RjRiR0o4OVZyQ2dVV2hSQVJXQUlqTi1DUXpRWFF6dkluUkItVFdiMDIxbndGMkxfWkpkSk1BQmpVQ3AtdkpNSmdaQlF0RDhFZnBobFJ3Y3VIRnZ4VDJSYnl4Mk5yZzVZejFuV1VQZXJ4LVJNcmk5bHpwaVVCUnhfNFlYRFc1RzRnNXdn?oc=5",
-      "publisher": "Deadline",
-      "category": "Movies & TV",
-      "published": "2026-12-18T20:12:00+00:00"
-    },
-    {
-      "id": "98c662008a29ca1bd5be",
-      "title": "Everything Coming To Apple TV In January 2027: Full List Of Movies & TV Shows - TVLine",
-      "summary": "Everything Coming To Apple TV In January 2027: Full List Of Movies & TV Shows TVLine",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85MTJOVERid0JnT1d6YmNhZlVoaURWcmVFZm1yTmotcGplTDJPVXJvN0FEamZPbEFqOThOcV9LdnBua2dIaVRIcHgwNTM1OGZlbG1jVWRfTUlmRERyMVlYUTNzNWhSaGFzdnppNzhzTWtIcC1KZVp5OUpEdjBic2M?oc=5",
-      "publisher": "TVLine",
-      "category": "Movies & TV",
-      "published": "2026-12-18T20:08:46+00:00"
-    },
-    {
-      "id": "77acd510fd735f8c11b9",
-      "title": "Read the Screenplay for ‘Your Mother Your Mother Your Mother,’ Which Leads This Year’s Indie Spirit Noms - IndieWire",
-      "summary": "Read the Screenplay for ‘Your Mother Your Mother Your Mother,’ Which Leads This Year’s Indie Spirit Noms IndieWire",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdWNnTHRQT2RjOTVEYlZpbDN4eXR1WDFzRkh4eWxXS1hfTDlnXy13TzlSY0tscWpfTW1FZGtWZXgtOV9LeTJodmJ1T2lZeHo2Tm5WV1UwRUxYM0J5ZGdadUF5UzBtWjRnaUE0OGNrYTRqeWpiSjFTUTNOSGJuck1MR2lJRVhRMk1HcU5MNTFvN19IN0YtNFJFYTctRkdFMi1pcXlwRmFwRUFfMkQzZDFFRjhOZw?oc=5",
-      "publisher": "IndieWire",
-      "category": "Movies & TV",
-      "published": "2026-12-18T20:00:00+00:00"
-    },
-    {
       "id": "002b2157274a3d0fb3c7",
       "title": "Testing gaps in new AI security models - VentureBeat",
       "summary": "Testing gaps in new AI security models VentureBeat",
@@ -12119,15 +12416,6 @@
       "publisher": "Goal.com",
       "category": "Football",
       "published": "2026-12-18T19:43:40+00:00"
-    },
-    {
-      "id": "53e1a6c00cf3969be87e",
-      "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is A $521 Million Retro-Futuristic Sci-Fi Epic) - ScreenRant",
-      "summary": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is A $521 Million Retro-Futuristic Sci-Fi Epic) ScreenRant",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrd0x3NzBRelJrZklHUkhmdGp4WTExaEUxWkRwd3F1ckdSb3gzM2o0cUNLZWZ2NkVfWlk5RlQzSWI3YzVoeWdpUlFsMEJVck4tVnhTcnFPWmF0M0xRRkxIbGE3RG5jTU16VlBMSl9BZzhscVE4VmUwMUpxM1FkQQ?oc=5",
-      "publisher": "ScreenRant",
-      "category": "Movies & TV",
-      "published": "2026-12-18T19:30:21+00:00"
     },
     {
       "id": "1ad94ac124c8c0ceb88b",
@@ -12200,15 +12488,6 @@
       "publisher": "Premier League",
       "category": "Football",
       "published": "2026-12-18T18:34:36+00:00"
-    },
-    {
-      "id": "4d9171412b419af41316",
-      "title": "Melissa McCarthy on Her Love of Working in TV and New Movie With “Fantastic Human” Connor Storrie - The Hollywood Reporter",
-      "summary": "Melissa McCarthy on Her Love of Working in TV and New Movie With “Fantastic Human” Connor Storrie The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbEZBZmdMVjB4VGNwZUw0aDNrSlhIbF9QU1lzc21Xdk1uLURPdE9BdVJlVWZFR3JWVXdlMUlCYkMyZjVpVDRsaGNvV0hXaUZMTF9vLTJlb0tqYlIxZU5CdlBHZ3FFcktRZVRsOUMxNXdNcEhwcHZCS1FpMVpRRDdIZVRyR2RJcHFIUWNTbm1IMWwwYmtlcm1oenR1dEhwRm04MUZxT3BZQXprbTBHX3Q0cjlB?oc=5",
-      "publisher": "The Hollywood Reporter",
-      "category": "Movies & TV",
-      "published": "2026-12-18T18:29:21+00:00"
     },
     {
       "id": "58c6b69e0e27f3271b7b",
@@ -12472,33 +12751,6 @@
       "published": "2026-12-18T16:00:09+00:00"
     },
     {
-      "id": "6165c5523eec981a464a",
-      "title": "Independent voters aren’t undecided — we’re unaffiliated and done being locked out - The Hill",
-      "summary": "Independent voters aren’t undecided — we’re unaffiliated and done being locked out The Hill",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmlyeE56UXFONVBLUkp2QVVfVWNjd3hWN05OOXJCcUh3ampJRjBJVzdBWVdtWWVheU5GQVRCd1lrNkVhSkc1OFhCU2xHNHlRN2h3WkRvQV9QUmw2Y1NESmhrcm5JNFpSMWJ4M0lGWlVORlltMl9CdVJ3NUpBeUVoWTh1Qk1KbW_SAYwBQVVfeXFMUGhuX1BJNkVLQ2duek9XZC1WWVEtbGowRnQ3Um1tWWhVVmZ2NFRoaUN1c0NSUkxhWWJVQ2FwX21GbVVvc284OUF5N2tIWHlfSkpBNnhpLVB3eWlCQ2VGU0F6NjRoa0UtRmR0ek95QjJ0QU11VjRIb2t3cnNJNFh0YWlZWjd4VThYMEhxUVk?oc=5",
-      "publisher": "The Hill",
-      "category": "Politics",
-      "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "id": "cc84be6eceac66954b9a",
-      "title": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention - The Guardian",
-      "summary": "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalpfWmtYVmM1cTlOdTNPaGdPZVRTZ2RXbmR0aFpYRkRReGs4YW1XMEM3RTVKd1JKN0ZGNnV2czE1Vmp2REJzc0RxN3BjTWZYblpmTUNJN3lRVnVfT3QxM2RZOWZ2X1Y0dlE2UTE3OENmcnpGZ1ZUOTdmdE83aW1CeG1rSW1iSzd1ZlhMTkNGSzg5S0dDbzRmRQ?oc=5",
-      "publisher": "The Guardian",
-      "category": "Politics",
-      "published": "2026-12-18T15:58:00+00:00"
-    },
-    {
-      "id": "931f9465c2692bb6c876",
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
-      "summary": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts NPR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
-      "publisher": "NPR",
-      "category": "Politics",
-      "published": "2026-12-18T15:53:15+00:00"
-    },
-    {
       "id": "70162469e8ff546aa591",
       "title": "Shakib’s NOC requests to be reviewed from now as per Govt directives - The Daily Star",
       "summary": "Shakib’s NOC requests to be reviewed from now as per Govt directives The Daily Star",
@@ -12542,15 +12794,6 @@
       "publisher": "The Record from Recorded Future News",
       "category": "Cybersecurity",
       "published": "2026-12-18T15:31:03+00:00"
-    },
-    {
-      "id": "f0c0a6619a0b7ba4bb0c",
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump - NPR",
-      "summary": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump NPR",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBqT0xlVU1INV9WMnlNN3ZGMDNSSmZTTlhYQl9FcEhGaEJ0NGJxSkVGWXpocDNHNEVEQ21objh3WFNBa0tJdTFVVHFFT1BHWHAxc2FkRWtvYmg3NjBYc3hiTDhTU2l2Z0lqUHgwc0h1WTZiazMwWF9RandJcjRXUFJnTno2S3BCYlBnV3BzSUJfUWFOOWhV?oc=5",
-      "publisher": "NPR",
-      "category": "Politics",
-      "published": "2026-12-18T15:26:52+00:00"
     },
     {
       "id": "87ceb22515d1415defcf",
@@ -12661,15 +12904,6 @@
       "published": "2026-12-18T14:23:35+00:00"
     },
     {
-      "id": "cf3df2eb2815fdb2cb60",
-      "title": "Philippine Senate has removed Sara Duterte as vice president — what happens next? - DW.com",
-      "summary": "Philippine Senate has removed Sara Duterte as vice president — what happens next? DW.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3JYOXV3eFZhUHZEWXJKODRVRG9GYzBuZkc5VkF6dXlUOV9vcWhRNFNJbmI3Wm5VWHVlaEQ5QjYydVNFQWFfSnFoM3Mybl93REp4NzlwTVZpcUs5ampUSGkxVnhvNjI1bFZUNFM5SlR0Q05PTkNfYnNvVWN6aUFKMFlHRW56bk5xMkdGSjhFVUFjUdIBkgFBVV95cUxNODItekdRTmxSemFKZ1BXeDBlT2FpbXhUZ00zdjJfQVVwMmxLM1VmOS1CYzdEMlFuNDBKY1FTeWhfbjNNZ2hXcl8zdDlCbS1CSmRfdW13aVRmOHRQUXdSaUtLQU1lRlc2b05NYWZpZjlzUW1xc3VaT0VNcEtvZzlvMjlGMzdreDdGeExnMXZPZ2FoUQ?oc=5",
-      "publisher": "DW.com",
-      "category": "Politics",
-      "published": "2026-12-18T14:21:01+00:00"
-    },
-    {
       "id": "267964ab6104415def25",
       "title": "Protecting Your AI Crown Jewels: 3 Defense Principles - Towards Data Science",
       "summary": "Protecting Your AI Crown Jewels: 3 Defense Principles Towards Data Science",
@@ -12721,15 +12955,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaTRLblhaN1N3LVQ3eXRDMkRUdXBodUFXTG5kblpGaG9RdzJUT3VFckFmRGRCMnUwU3ltZTR1Q0pSVVBha282MjlxVGNJTXF1Qnp0TkY0UFFDUG1aZEdiaXRwUi1QVWY3ejVScFNrQTFlRHNDTzNiVWN2b0x2ZnpCZk5LQV9DeVZmdFpsNG9pRkpLUQ?oc=5",
       "publisher": "IGN",
       "category": "Gaming",
-      "published": "2026-12-18T14:00:00+00:00"
-    },
-    {
-      "id": "a3e30d4d2512e1f5646d",
-      "title": "2027 will begin the post-Trump era - The Hill",
-      "summary": "2027 will begin the post-Trump era The Hill",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qUWVJYWNER2xleWtxaHJQZ1BRYTRGUTNGTHQ4UWNzVGh6akZhVTFOQzJMa0ZFcjF4STViY1NWc011Z0NKMDM4NmUwQmRkX0c4cmcxRVVPc0NLWXl2UWJqVUtCSWtBcE54UmN0ZDhCQTNIUzNKNEHSAXtBVV95cUxPaDVEQjkxdkUzNUxndDNJYTc5MTIyaXJxSjh3VldXa3RtNUE4dzF5VFpCeENIWGtYZmxsUGVrU0RQYm15WVEwSjNsLVY0S1RyTHJJUjkwR0R3RlI1MkJCUUhjZ1NMdTFVVWpsc09tb2lYbUdwT19mMjRzS3M?oc=5",
-      "publisher": "The Hill",
-      "category": "Politics",
       "published": "2026-12-18T14:00:00+00:00"
     },
     {
@@ -13291,15 +13516,6 @@
       "published": "2026-12-18T05:21:00+00:00"
     },
     {
-      "id": "18929584b15cfd13876f",
-      "title": "‘Avengers: Doomsday’ opens in Bangladesh alongside global release - Banglanews24",
-      "summary": "‘Avengers: Doomsday’ opens in Bangladesh alongside global release Banglanews24",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UVhGbzNKVU4tUy1vR182UXlaNXNibzZQV203UlU3T09ka1hwQmJiSjVvOXV5aDRqNDZWaWwybllvSUZsLU1jSy1oUjZGcmtTTlhybjVWTFQ4QmpmVzd6ODFuZU1Vb3hNTlNWaWJuWmxxUQ?oc=5",
-      "publisher": "Banglanews24",
-      "category": "Bangladesh",
-      "published": "2026-12-18T05:12:51+00:00"
-    },
-    {
       "id": "b601a01c4c8409b52a36",
       "title": "Poland: Staff Concluding Statement of the 2026 Article IV Mission - International Monetary Fund | IMF",
       "summary": "Poland: Staff Concluding Statement of the 2026 Article IV Mission International Monetary Fund | IMF",
@@ -13363,6 +13579,15 @@
       "published": "2026-12-18T03:01:32+00:00"
     },
     {
+      "id": "b13896a6fd7940f59412",
+      "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor - SiliconANGLE",
+      "summary": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlRmZFJyNVFDUnRTbHBHZVpuTUlSVkFRM19QV2ZwYURoNnhPb0o2b1dveEdfTHpFNXhkMXplWk41Q1VSUlRKb0FIMDlnWllxNEh4THdNVmg1SmJiWlBmZ2tkY0RxMERHeFFZaW1hamloUTFndE94SEdzcTdnaEo3c1BMYllUWVNza05OVnJuaHp1aGEtU3ViN3F0NGl4SEVuRmNPTW5VQ0hlOUpSOGNhRQ?oc=5",
+      "publisher": "SiliconANGLE",
+      "category": "Artificial Intelligence",
+      "published": "2026-12-18T02:54:00+00:00"
+    },
+    {
       "id": "0b4e0965b311794bd9c0",
       "title": "Orcas spotted off Wales coast may have been lured by tuna - The Guardian",
       "summary": "Orcas spotted off Wales coast may have been lured by tuna The Guardian",
@@ -13370,15 +13595,6 @@
       "publisher": "The Guardian",
       "category": "Environment & Climate",
       "published": "2026-12-18T02:30:00+00:00"
-    },
-    {
-      "id": "84e220006aee555fbaa8",
-      "title": "Remittances rise 67pc in July-November over five years - Prothom Alo English",
-      "summary": "Remittances rise 67pc in July-November over five years Prothom Alo English",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Xdi1KTUp2UUZpeHRXYlJCVEJfdlBjdDN2WmlobG03NF9Rc25WU1UzVmY2UXJmand5QWptSzhFd0tsTE1BYnBYME9CejN6NFNhbEoyZ29VWk9UeWNpZlhYNEk0WXBqdlB6eFHSAXdBVV95cUxQd0VfM2w3cVp1ZG9LSEkwd2hWdmxCLTdxVGlmM2pNX1E1OFExOFB2WTM3NjRZRjU1S19wblEyWFlBZ2hRaUR2X2NTZmFZV2Y1a3ZRWkVXNEZ5cEVpeTZ3MDY1Nk9DMU9obXg0NnlpTDIwTGtabFk2VQ?oc=5",
-      "publisher": "Prothom Alo English",
-      "category": "Bangladesh",
-      "published": "2026-12-18T02:20:56+00:00"
     },
     {
       "id": "ff44a7a505941079a4a9",
@@ -13597,15 +13813,6 @@
       "published": "2026-12-17T22:12:13+00:00"
     },
     {
-      "id": "6587ab03b674296c53b9",
-      "title": "Transfer Centre LIVE! Football transfer news, updates and rumours - Sky Sports",
-      "summary": "Transfer Centre LIVE! Football transfer news, updates and rumours Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTjRESXdPR1l3a0ItLW5rZkJyQlRDbmJoVGI5ME9iTnFmeXRzdXNaSnRPdXhHcHQwNzJqWEF5MjZCb19zZGhwUGZuOFp0S0EwdmhB?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Football",
-      "published": "2026-12-17T21:58:00+00:00"
-    },
-    {
       "id": "4d2f5d8ff4bfd0b2c5ba",
       "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel - Space",
       "summary": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel Space",
@@ -13660,24 +13867,6 @@
       "published": "2026-12-17T21:22:00+00:00"
     },
     {
-      "id": "ce37a4226329673ef829",
-      "title": "Grand Theft Auto made Hideo Kojima \"appreciate how amazing Western games were,\" but he couldn't make his own GTA because \"my programmers would get furious with me!\" - GamesRadar+",
-      "summary": "Grand Theft Auto made Hideo Kojima \"appreciate how amazing Western games were,\" but he couldn't make his own GTA because \"my programmers would get furious with me!\" GamesRadar+",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdmhON2J2T0ZGdjUtMXNjaFJTVmFzeXlCNnF1dkpRT0NPZUVJMmh5TTlzTkw2R2dWVGVVMHhnZWQtckhCVWFNaVAtYWVfek5HMHJnaHo0N0tKeVRWdDBTNE05NTVlamJ2R1ZVTUNTRHd2d0xaRUxkdXhNYzFQOUt0LTJiYUNId1hZdWlPZ3IwUmgzenBnN0hXNmZNMGx4eG5rZzZEaGxiNzdsVjVPVHg3UnhYMkZWUE9WUlM4R3REYTdUT0E0aVJWczdvRWNIc0dsMFFYd3dKbzYwdHA0eUdZYXU1eDNnWlFrN0dCMkpmbnk4NzhBRmJvYVNDODBwSkZPODhXd1ZhRXlzWFQweW95cXJyLUtBTDlmQ2hpdVVab3JRWTFSdlBidEV6MGJfcV9DSHc?oc=5",
-      "publisher": "GamesRadar+",
-      "category": "Gaming",
-      "published": "2026-12-17T21:16:02+00:00"
-    },
-    {
-      "id": "0a99ed1e8e4c3379a38c",
-      "title": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A 'Personal Choice' And That 'Refusing Has Consequences' - Kotaku",
-      "summary": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A 'Personal Choice' And That 'Refusing Has Consequences' Kotaku",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQTY5Y2pYeEFKNUFrNFdjTnh4S1Exb0dEbUVtMnJrNGNXeFZBbUZsaW1BSEtrNjNzRDA4SGF4ZWNRaTVqY1MyR3JqYzAtZy0tM2hWUS0yNVE1RjBiMzB0NE9BdV9MRGp2UWktSzczbnRFZFVHcGY1NGdKMmI4eXkwdmZrSUs2N3UzWXY2WEM4V3JncTJuZXdHSWZmb01lRl9GR1QyVW5EOFpuTnpLQzlDNjFPQm5PVW5YYlBJVkRDeFVHMVRveDhhdVZNU2x2ME8tSGZoeWFFSkVIQlJNN1FOZklFTlEyYk40Tmh3bGx3?oc=5",
-      "publisher": "Kotaku",
-      "category": "Gaming",
-      "published": "2026-12-17T21:15:39+00:00"
-    },
-    {
       "id": "f8ef957827d101c900fa",
       "title": "Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits - Live Science",
       "summary": "Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits Live Science",
@@ -13712,15 +13901,6 @@
       "publisher": "WIRED",
       "category": "Cybersecurity",
       "published": "2026-12-17T20:47:00+00:00"
-    },
-    {
-      "id": "425ed6dbb0f492ac3293",
-      "title": "Sony CEO Says AI May 'Reduce Costs,' But The Company Won’t Rely On The Tech As It's Not 'Distinctive' And 'There’s Already More Than Enough Content' - Kotaku",
-      "summary": "Sony CEO Says AI May 'Reduce Costs,' But The Company Won’t Rely On The Tech As It's Not 'Distinctive' And 'There’s Already More Than Enough Content' Kotaku",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcnU0aWIzRVFkR1JiRmdjcWZsOTNfWTdBeTR4bVJHdXVTX3Nxb25TcmRCenU0N1pfYVNFN0JySzQ1RW1Pc1piS01pUG8zX3BxN0VkVVVwY2w3ek9WWm1iRERuUk16M3Y4ZWZtRFBFVWZXOUtYV3VzdEVGQkx3TWN0OS11Q3YyRVExWkltU1F1bWpnS0NONXhJeHVXXzduZFZUTWJKLTE0YWJCMnhWdk9ISmNBM0txOThyR2l5MDBMRll3NHZGSWVBOVFRUHlMaGROSWVJcS1CbXlSdHNEeVZTcmtlTnVCWGJDU2pDX2o4VGlfMWZzWUw1RVBTdW8?oc=5",
-      "publisher": "Kotaku",
-      "category": "Gaming",
-      "published": "2026-12-17T20:45:40+00:00"
     },
     {
       "id": "27d28e554495e239d6c0",
@@ -13822,15 +14002,6 @@
       "published": "2026-12-17T19:21:58+00:00"
     },
     {
-      "id": "27b83871fed5936cbeed",
-      "title": "BGB fires at drone from India along Meherpur border - The Daily Star",
-      "summary": "BGB fires at drone from India along Meherpur border The Daily Star",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTW9vYWt4Wmg3V0pzTWpZYlYtc0d5SHg2aVV1NGtPOWFZZEZwZExMMXpnZDVHd2I1ckVBRVhLeFFRREtIRzFVVEU5Wmpvb054SXpYQmtFVEprRHlWWVdmRnNvcnZfemJ4WDdoYW0zU0hQV2NyaDdISmlWNDRLOFpIYTE4VlFGTXo1QmtpWjhkdGNHSUpE?oc=5",
-      "publisher": "The Daily Star",
-      "category": "Bangladesh",
-      "published": "2026-12-17T19:14:38+00:00"
-    },
-    {
       "id": "43dd6069e41f160dbfc4",
       "title": "My child is about to start Year 12. How should I support them over the holidays and beyond? - The Conversation",
       "summary": "My child is about to start Year 12. How should I support them over the holidays and beyond? The Conversation",
@@ -13856,15 +14027,6 @@
       "publisher": "WIRED",
       "category": "Technology",
       "published": "2026-12-17T19:02:00+00:00"
-    },
-    {
-      "id": "4fc16d8e4674d3def35c",
-      "title": "Designer [Contract] (Retro Studios) - Nintendo",
-      "summary": "Designer [Contract] (Retro Studios) Nintendo",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYMWlrbUN6LVNtYllWVVlnX2JmeGItcWVKdkNEeWpjRDVsdFBDWHpjbzgtNU9tQ2xfSnBjOUQyNlhkamNhTUxXWWlPQllOUms5Y0tFd1U4bVA?oc=5",
-      "publisher": "Nintendo",
-      "category": "Gaming",
-      "published": "2026-12-17T19:01:52+00:00"
     },
     {
       "id": "fb3befefaa002cd45263",
@@ -13937,15 +14099,6 @@
       "publisher": "Bloomberg.com",
       "category": "Economy",
       "published": "2026-12-17T18:13:28+00:00"
-    },
-    {
-      "id": "0dde592ccc7ff85e19b0",
-      "title": "Tk 85cr pulled out suspiciously, Mercantile Bank blames blankets - The Daily Star",
-      "summary": "Tk 85cr pulled out suspiciously, Mercantile Bank blames blankets The Daily Star",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmNVMFJadmNSMGJCbGlPMnhHN1dYVnVNbGs4X3ZESFNkWWphdXFKQ01ORVhsVEloRnNXRE9ZQ0lMcXRQZFlUdmc4Y001UDBOMjRPWENWQUF0ZzVTZ3o4X3BrN1pQYzk5UnRTLTltMUEyalBaOG93YnVkVVVVVGpHYXQ3dlpFd2p3WGw4aVVJTk80QWJhUTlNRXlubHpRYkR4dk9LUjBuQkdxb0FfcWtOem9QU3NJVUZxWXlac1Y1bw?oc=5",
-      "publisher": "The Daily Star",
-      "category": "Bangladesh",
-      "published": "2026-12-17T18:08:15+00:00"
     },
     {
       "id": "1bcc50c126ce7d1cdc26",
@@ -14423,6 +14576,15 @@
       "publisher": "Science Daily",
       "category": "Science",
       "published": "2026-12-17T12:16:03+00:00"
+    },
+    {
+      "id": "220944929caa7f9af1b1",
+      "title": "The Biggest Supermoon of 2026 Is Coming Just Before Christmas - National Geographic",
+      "summary": "The Biggest Supermoon of 2026 Is Coming Just Before Christmas National Geographic",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRDlTQnI4RkRLZ0h0cmFyMkZDTHNOczBwY2FEMHVoM0Z3LU1tVXFrNmxMYkp6azhjOHYtUlI5WFVHZzZURWc1MUxUejdkUkFMX2tvQThuTlN2QlNTanN1Vy1mUGpWZmtiQjVSNS0zYlZtVU91bUc4YW03Z1hCOFk?oc=5",
+      "publisher": "National Geographic",
+      "category": "Environment & Climate",
+      "published": "2026-12-17T12:05:12+00:00"
     },
     {
       "id": "d1e509ccaf28aab068a4",
@@ -15487,24 +15649,6 @@
       "published": "2026-12-16T15:26:57+00:00"
     },
     {
-      "id": "cd4a9bb923c89266c086",
-      "title": "How the Premier League became more competitive, and less predictable, as upsets reign and underdogs flourish - Sky Sports",
-      "summary": "How the Premier League became more competitive, and less predictable, as upsets reign and underdogs flourish Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOREZKeUNDZjZJXzBTY280Z1gtQlpQT3FnbV9RUW9KMDAzelJFNnpWRHlMSHFvbVEtck9oN19leGNuVTRtQ3NCYVZmUkpTb3NkSnJUNzRYNzF0b0xiRDJtQ3dYLUpKSEozTFZxYTdtdjlmSGxaYUdmMmdRaGFlXzJfbGFMSVFOMm5MNzd5VXVXY3FrR0JaNUZfWlBtaW1XSXZVd2stZThYREhWRG9pNU5reF9Idmc2cUpsZkF1WXBMS3Zvc0VyNHcxeVZCNktiZGRUc1hUTUFudm9hRzdXQ1FvS3N6NTZkYUtqbFo4?oc=5",
-      "publisher": "Sky Sports",
-      "category": "Football",
-      "published": "2026-12-16T15:24:56+00:00"
-    },
-    {
-      "id": "7daaa0bd0f773abe9827",
-      "title": "USD 250 million solidarity funding from FIFA Club World Cup 2025™ to be shared between European clubs and the global club football community - Inside FIFA",
-      "summary": "USD 250 million solidarity funding from FIFA Club World Cup 2025™ to be shared between European clubs and the global club football community Inside FIFA",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOWxZNi1nY2xxZVVZRFBkWDVhUjByMGZ1UmNMeWRzQzdMMEVESlFHWnd5RTdKSUJvR0tUT1ZwaVZ5bFE5Z3JmRmwxSURuUDcwc01IZVRtNFU2QlZBc1JFUEE5TVpILWpQaTZtRTQwM3M0U3BMU29NWmdjcW9OYm5KTlhCcVByYmRjRENKWGNveTZUdnQ5eDNmcHNSLWxDSUVrN1V2UjZONldzSXhDcU0wUExPS29SclRHTDFBRDFvcTlLNm5VN0ttV0drbTBDY0JtX1FCY19wWlpndngxRmc?oc=5",
-      "publisher": "Inside FIFA",
-      "category": "Football",
-      "published": "2026-12-16T15:17:39+00:00"
-    },
-    {
       "id": "6182df9503a00d7cfcfe",
       "title": "Orange Collective has a new playbook for AI-native venture capital - TechCrunch",
       "summary": "Orange Collective has a new playbook for AI-native venture capital TechCrunch",
@@ -15622,15 +15766,6 @@
       "published": "2026-12-16T13:42:23+00:00"
     },
     {
-      "id": "81cb8529f265940f2706",
-      "title": "‘Perfect place’ - Ollie Watkins given Tottenham transfer advice by Jermain Defoe as England striker sees Premier League return from Saudi Arabia speculated on - Goal.com",
-      "summary": "‘Perfect place’ - Ollie Watkins given Tottenham transfer advice by Jermain Defoe as England striker sees Premier League return from Saudi Arabia speculated on Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdEZ1VWNMOFNEcHNwY2I4M3U2WmhweTVibHFLMjRjc092YWNrZDJWMzN3ZEJlWXB3VklzRlJ4RWlQU3FSZEE5ZURVTlNwYVNNdjlmWm9Pbldpc2NndXl0QWtxVU44QTNrcXZ5Zkl3TFlqRjZDVmxQNUVpeVdLZkRkWkVPcWVWTEYtZUxPdEtnYXVfX0diaWtla3hpN2l0SHlPTjlsSy1faG9LMlpwRmdncXFqRW1FbFdjQ3VUc2QzTV9teGYzeTRYbzRtOWhmUWNNdlZ3TVN4NkhFeUxHQVpUSFBnSWRLM3h1NUIw?oc=5",
-      "publisher": "Goal.com",
-      "category": "Football",
-      "published": "2026-12-16T13:30:01+00:00"
-    },
-    {
       "id": "76758f65d9dc289108b0",
       "title": "Coalition of countries bets on corporates to fund nature through carbon markets - Reuters",
       "summary": "Coalition of countries bets on corporates to fund nature through carbon markets Reuters",
@@ -15701,15 +15836,6 @@
       "publisher": "National Geographic",
       "category": "Environment & Climate",
       "published": "2026-12-16T12:04:53+00:00"
-    },
-    {
-      "id": "1d722c11a9ef5a1c988d",
-      "title": "Detroit can’t hide from Chinese cars forever - The Verge",
-      "summary": "Detroit can’t hide from Chinese cars forever The Verge",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUF0TjlxX015dkpzLWVEVGlpdk5keTBVQ09ETlloTjZ0R0FzRW1iV3RjV3k3V0dmdnhmWF9NcXQwUThQUklJUml6YmtjOGwyQWktTFl2UTZPV0xBSV9oeXF1aFlXQmNxN3NNdzMwS2x3Z21mcVMwalpvSi1qSTNJQ0lLckJZSzVEaWl5Nm1EOG5QTUt2enhhbVEyS2t4Sm8?oc=5",
-      "publisher": "The Verge",
-      "category": "Technology",
-      "published": "2026-12-16T12:00:00+00:00"
     },
     {
       "id": "8ad008fddfa76b9ed511",
@@ -16097,132 +16223,6 @@
       "publisher": "The Planetary Society",
       "category": "Space",
       "published": "2026-12-16T03:21:05+00:00"
-    },
-    {
-      "id": "7ef0135a7d662fe7e51c",
-      "title": "Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says - Reuters",
-      "summary": "Lowest global fire emissions on record in 2026 despite intense fires, EU climate ​service says Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeThMcDBzY0EwYVFtdmZFSTNLbDRyazR4RWhpSTBkR1ZsZmdyMDM2TzFsV0UySzRTV1NMQnZjNmNHOUlxa19OZVZpTG5qRi1PYTVSaTB5SV80MUltMHJ6YXpBVU1FNHpNZ1FOX0NubmxjN1RKT29qdXZoa1dGY3M4alRzem5BZDVqazh4WGtwR1ZoVk5QNFpzUzhGeFp2MHhlSFI5NFplX2dIbVU2SGNhdU9meE41VUhwUml6ZndacjZzZEt6SU1z?oc=5",
-      "publisher": "Reuters",
-      "category": "Environment & Climate",
-      "published": "2026-12-16T03:07:25+00:00"
-    },
-    {
-      "id": "7399fbc096727f097d72",
-      "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens - MarkTechPost",
-      "summary": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens MarkTechPost",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZGFad2lQUFoxUXhmRTBwVTh5VVlPZktucVFuaWhCWnZIeU0tbUhZU2k3Tl9KYXNQd1JpSFZpM1BJWjF6cS1EUEc4UzVScnpWbjhBTGVGbDdBMHAzUmNQNjcyN2ZrQTc2VkVBTlFLczg2dkNfRU9OYWc1Mk94UGktcHpuWDE3VXVGZUxsbGdVN3BoQ2pPVmZtc0t30gGaAUFVX3lxTE9kYVp3aVBQWjFReGZFMHBVOHlVWU9mS25xUW5paEJadkh5TS1tSFlTaTdOX0phc1B3UmlIVmkzUElaMXpxLURQRzhTNVJyelZuOEFMZUZsN0EwcDNSY1A2NzI3ZmtBNzZWRUFOUUtzODZ2Q19FT05hZzUyT3hQaS1wem5YMTdVdUZlTGxsZ1U3cGhDak9WZm1zS3c?oc=5",
-      "publisher": "MarkTechPost",
-      "category": "Artificial Intelligence",
-      "published": "2026-12-16T02:12:42+00:00"
-    },
-    {
-      "id": "8277875ed9bd5321be94",
-      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents - MarkTechPost",
-      "summary": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents MarkTechPost",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLW9xdzA3MVhDclVZUC1qb1ZtamV0R21wU1hlMDVuYjAzNDcwc3FnLU5rWFFzcEpaMDkxeF9KZm1QWC1mZzhYLXlfUHVfQUM3V0hXem4xT1VFQmJkOUpHRERRdnlZM3ZER1NyTHd6NmdqVmlrMFRoaE01X2MxLXpzQkd2LU1LTDEyaHfSAYoBQVVfeXFMTi1vcXcwNzFYQ3JVWVAtam9WbWpldEdtcFNYZTA1bmIwMzQ3MHNxZy1Oa1hRc3BKWjA5MXhfSmZtUFgtZmc4WC15X1B1X0FDN1dIV3puMU9VRUJiZDlKR0REUXZ5WTN2REdTckx3ejZnalZpazBUaGhNNV9jMS16c0JHdi1NS0wxMmh3?oc=5",
-      "publisher": "MarkTechPost",
-      "category": "Artificial Intelligence",
-      "published": "2026-12-16T01:13:58+00:00"
-    },
-    {
-      "id": "ca55efe25c52e3ee03fa",
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny - Dark Reading",
-      "summary": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRF9sWENlWmdwLUtZYzNLajhYUDNocXhDWEdqa244aDRTN3ZaQUlGbHY3MG9PemM0by1nODJXd1AzMVhCV2JfU0lwTHRVaHVLcGF3S3FpLVJfa2pPby1fOXNLZVJTOUQ5czdMV2Q4ZzNKbXBuRFI0YjFPcllZSmRrQWNtbFloVEdhY3RQTGY1d2Nub3RFdWc2YTN3bDZIYmJJdnBB?oc=5",
-      "publisher": "Dark Reading",
-      "category": "Cybersecurity",
-      "published": "2026-12-16T01:03:52+00:00"
-    },
-    {
-      "id": "c6a36b11ec9769d6819b",
-      "title": "Ballet helps children in Kenya's Kibera slum build a future - BBC",
-      "summary": "Ballet helps children in Kenya's Kibera slum build a future BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95UEc2MHZpeTJKQ2wxT3Zac25jcnl5NGNOa2FaNFdLTTE0VS00VGNMcXdqeFN0ZFIydDBoaVFvdW9mNmtYRnBxellkRHBzYVNKcHFWUmMyX3FBMms?oc=5",
-      "publisher": "BBC",
-      "category": "Education",
-      "published": "2026-12-16T00:25:42+00:00"
-    },
-    {
-      "id": "661928364fa8f42b454d",
-      "title": "A University System Wanted to Close a Rural Campus. Then the Governor Stepped In. - The Chronicle of Higher Education",
-      "summary": "A University System Wanted to Close a Rural Campus. Then the Governor Stepped In. The Chronicle of Higher Education",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYlVuZ2hyS01XT1pFbFZyX25IaTR0UldTaFBGY3lFTTRnMlRIOE9PZTFtRlVJQk5pNTFIZzNmM3dSUWhKU1hrNjNheUtVSW1zazFHS3FKUER0NjB6bTdHMmJKdXFiNjVCSkxQLTBSMGVoTEtObU1reWxoY0tnU21tTmlmSktsUjBWdlZYcTVYUGJOc1ZZZ2pvWmU0VnJiMkx0bEZnZThiV2ZVRUtNTnExZ01Daw?oc=5",
-      "publisher": "The Chronicle of Higher Education",
-      "category": "Education",
-      "published": "2026-12-16T00:12:18+00:00"
-    },
-    {
-      "id": "be7cceee382d30b1cc7e",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem - Dark Reading",
-      "summary": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObm9aeTJwTHQxNVdIVDhKT0F6X3pOejdZSzBYdzZlZzlsSUljTFQyX1JhZ1pza1NoWmFuU2lYVm9XRmZkaW1SbUdmM3BEZzVRY0dpRV9aUS1yeFZqRmhITXdJMGxrMTN1MlRHOGR2V0VNM0t0YllPWG5FY1piYndmM0VfcDFwQ1lqdVB0cUJsN0ZiZmF3QThBbUVBZUpIS09Zb1lrcWV6RlA1eWtoMXc?oc=5",
-      "publisher": "Dark Reading",
-      "category": "Cybersecurity",
-      "published": "2026-12-15T22:53:03+00:00"
-    },
-    {
-      "id": "1f0c7f83fd777329d2b1",
-      "title": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land - Phys.org",
-      "summary": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zbDZoVXhzRlJnNl9DUzFHbVdlMmpPZmlTa1lTSDUwdHptWlROWmpuUXRrbjV0TWF0VERCcHZvWVRUS2hQN0JkMGRhX1ZVY0RURTdyU01WaEppVFRDWmpvYnZMcUkwLWlva3BlTGxXenE3V2xyTmRuWGVLRQ?oc=5",
-      "publisher": "Phys.org",
-      "category": "Space",
-      "published": "2026-12-15T22:50:01+00:00"
-    },
-    {
-      "id": "9d28419d9c8aff9c2899",
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain - Dark Reading",
-      "summary": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONW5qRFdJT3ozelRuVVNDSmYzOS0zY0N3RkpVUnFjX0NJZGVlN0UxVGdXX2FRaFUxS0o2UnVQTzhVT1pKY1RfOHFfei1nUWhtd0l1S2k5enlEQ1JzanBPTWIzTDFsazZXQjBlTm03ZENscjJzUTd6MjBqckZMbDVKVENleG02ZU1XZ0NtNXA5YzB0TWhGUkVn?oc=5",
-      "publisher": "Dark Reading",
-      "category": "Cybersecurity",
-      "published": "2026-12-15T22:35:47+00:00"
-    },
-    {
-      "id": "bab5f665297663a8006a",
-      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life - Space",
-      "summary": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life Space",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanZIc1JCZElHOEtqSHVzSFJVYjhCMklDbXZCd1RET0lmMUhSWkVsWG5KcXB4UEoyZVByamVMdDNuWmpRT2FUMXN1VndIZm1feERrMnY0cUkzR1lWV1hPWFA2X211eE1UaUJTQndzSzdtcW5xMmVKTUYxWXZ6TjRYLWtsNTB3VlZ1aXlBWFFrYnhEdktyOG1oZnBZQVZPODBNNllycnY2LWFVam5zQ2ROb1ViUVFud1RIS096cEluaEl6Zw?oc=5",
-      "publisher": "Space",
-      "category": "Space",
-      "published": "2026-12-15T22:00:00+00:00"
-    },
-    {
-      "id": "9eaf570f3bc55b23c914",
-      "title": "Should Academics Trust Pangram? - The Chronicle of Higher Education",
-      "summary": "Should Academics Trust Pangram? The Chronicle of Higher Education",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MbUY1MHduYlpzMEpSQkJneTNyekg3Rndvbnd1N3dXNzJKN1EwQ0JHaXpRRTBucHBoZXNYNGwyeEdYNmRpQXd2aUZpVW55QzlxT283dVg1WExEUE5scXdhZUVXWjYwNTFFN0VoWDVablNPUQ?oc=5",
-      "publisher": "The Chronicle of Higher Education",
-      "category": "Education",
-      "published": "2026-12-15T21:49:54+00:00"
-    },
-    {
-      "id": "6ad34e60cd31dc07e1aa",
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers - Dark Reading",
-      "summary": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFRTOTZ4LW5JR0JOaE1Tb2pWaV9LcTVPOF92dHBYNTZtSDVlMWNTV1FyVUNsYUR4Q0lJeUxHb0NoU0lkZHlQY0dkMmNGcGFaSXBlN1BTbks1cTNRNWl2WnRQakhXSWZjZFR6TGhVX29DcjNyTEpxdHJTYzc5U2dNVDd0ZFB2QXdlY2Q3SW5OQm4wNzVEazF6d1NlWHNEY3FP?oc=5",
-      "publisher": "Dark Reading",
-      "category": "Cybersecurity",
-      "published": "2026-12-15T21:48:42+00:00"
-    },
-    {
-      "id": "a1f39359d4e762d665bc",
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365 - Dark Reading",
-      "summary": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365 Dark Reading",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenY1bExhNlh0T1NNNXBzTUl5eGo0YVNQLXpGTzEtVHdhQWZudmZ6WGVfWU1vdjNFRTNuNW91STgxcUdwdzF5NGZicmpvRlBnS19reTVzNXZxOHFNOGlSMk1qa2VDekNEd2JiN3JyTFBLeEttRFhXTE5QVERPQkp2QmtqYkIzTkxIMV9JMG5Cd1ZGTDla?oc=5",
-      "publisher": "Dark Reading",
-      "category": "Cybersecurity",
-      "published": "2026-12-15T21:22:57+00:00"
-    },
-    {
-      "id": "56e8e756e91a25725159",
-      "title": "Lightning on Venus? Good Question - Universe Today",
-      "summary": "Lightning on Venus? Good Question Universe Today",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrc09GM0hJa2tqNndYZ096SC02ZDZja0ZXYzFsc1lPV0xnU2ozeUlCZW8xZTJORlB6eVRNSWJ2WnBmZ1JQbWJpZzRfZGN2d1Nhdm9TMDVfZ29sMHY2NU03TS1hVVBFY0liQ01aNWFTUG00LVBRN1Y1NjEtNA?oc=5",
-      "publisher": "Universe Today",
-      "category": "Space",
-      "published": "2026-12-15T21:07:00+00:00"
     }
   ]
 }
